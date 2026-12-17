@@ -1,0 +1,28 @@
+# Tamil Newsline Express: daily card rules (set by the owner, 18 Dec 2026)
+
+Page: Facebook "Tamil NewsLine Express", Windsor.ai connector `facebook_organic`, account id 100889932808249.
+
+## What goes out each day
+1. Headlines card, 7:30 am Sri Lanka time: the 3 most impactful stories only.
+2. Financial card, 8:15 am: one money story that directly affects ordinary people.
+3. Breaking card, late afternoon (about 15 minutes after it is made): one breaking story of the day that directly affects people.
+
+## Choosing stories
+- "Directly affects people" means the reader has to do something or will feel it: prices (fuel, gas, electricity, water, bread, rice, bus and train fares), taxes and fees, exchange rate and gold price moves, bank and loan rules, salaries, pensions and welfare payments (Aswesuma), job and exam notices, deadlines, weather and disaster warnings, road and train closures, power and water cuts, health alerts, scam warnings, visa and passport rules.
+- Highly impactful for headlines: affects many people in Sri Lanka or Tamils in particular (North, East, hill country, diaspora), or is a major national decision. Skip routine political statements, court-date updates, celebrity news and minor crime.
+- Every fact must appear in at least two independent news sites, or come from the official body itself (Department of Meteorology, Central Bank, Ceylon Petroleum Corporation, a ministry, police media). If it cannot be confirmed, do not use it.
+- Do not accuse a named person of a crime. Only report an arrest, charge or verdict as stated by police or a court, and say who said it.
+- No deaths of children, no suicide details, no graphic detail, no ethnic or religious blame.
+- If there is no qualifying story for a card, skip that card that day. Never fill with a weak story.
+- Check `topics-log.md` so a story is not repeated, then add a line for each story used.
+
+## Writing
+- Tamil, modern script only. Plain words, no exaggeration ("அதிர்ச்சி", "பரபரப்பு" are not used).
+- Name the source on the card and in the caption.
+- Caption: the facts in 2 to 4 short sentences, what the reader should do if anything, one question to invite comments, 3 to 4 hashtags.
+
+## Making and posting
+- `python3 make_tne.py spec.json out.png` (see the top of that file for the spec). Fonts: run `npm i @fontsource/oswald @fontsource/archivo @fontsource/noto-sans-tamil` in this folder first.
+- Look at each PNG before posting: no cut-off text, and no old-style Tamil letter shapes (if Tamil shows in a different, thinner font, the Tamil font did not load; fix it and render again).
+- Save the PNG and spec under `tamil-newsline-express/YYYY-MM-DD/`, commit and push to `main`, then schedule a photo post with the link `https://raw.githubusercontent.com/vikey18-max/pesummanam/main/tamil-newsline-express/YYYY-MM-DD/<file>.png`. Facebook needs the time at least 10 minutes ahead. Times are given to Facebook in UTC (Sri Lanka time minus 5 hours 30 minutes).
+- Before scheduling, list the page's scheduled posts and do not make a second card of the same type for the same day.

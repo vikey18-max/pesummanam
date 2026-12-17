@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
 """Tamil Newsline Express headline card (1080x1350), style D (black / yellow / red).
 Usage: python3 make_tne.py spec.json out.png
-spec: {"date_ta": "18 டிசம்பர் 2026", "title": "முக்கிய செய்திகள்",
+Headlines card spec: {"date_ta": "18 டிசம்பர் 2026", "title": "முக்கிய செய்திகள்",
        "items": [{"place": "யாழ்ப்பாணம்", "headline": "...", "source": "..."}]}   (3 items fit best)
+Single-story card spec: {"type": "story", "kind": "finance" | "breaking", "date_ta": "...",
+       "tag": "நிதிச் செய்தி", "place": "கொழும்பு", "headline": "...", "points": ["...", "...", "..."], "source": "..."}
+       finance = yellow tag, breaking = red tag. Keep the headline under about 70 characters and 2 to 3 short points.
 Needs playwright + Chrome and `npm i @fontsource/oswald @fontsource/archivo @fontsource/noto-sans-tamil` next to this file.
 All Tamil is set in Noto Sans Tamil (modern letter forms).
 """
@@ -28,10 +31,26 @@ CSS = f"""
 .place{{font-family:'Archivo','NT';font-weight:800;font-size:28px;color:#FFC400;line-height:1.4}}
 .hl{{font-family:'Archivo','NT';font-weight:800;font-size:44px;line-height:1.38;margin-top:4px}}
 .src{{font-family:'Archivo','NT';font-weight:600;font-size:24px;color:#C8C8C8;line-height:1.5;margin-top:8px}}
+.story{{flex:1;display:flex;flex-direction:column;justify-content:center;padding:0 56px;gap:30px}}
+.tag{{align-self:flex-start;font-family:'Archivo','NT';font-weight:800;font-size:44px;line-height:1.35;padding:8px 28px}}
+.tag.finance{{background:#FFC400;color:#0A0A0A}} .tag.breaking{{background:#C8102E;color:#fff}}
+.big{{font-family:'Archivo','NT';font-weight:800;font-size:68px;line-height:1.32}}
+.rule{{height:8px;width:160px;background:#FFC400}}
+.pts{{display:flex;flex-direction:column;gap:20px}}
+.pt{{display:flex;gap:20px;font-family:'Archivo','NT';font-weight:600;font-size:36px;line-height:1.45;color:#F2F2F2}}
+.pt i{{flex:none;width:16px;height:16px;background:#FFC400;margin-top:18px}}
 .foot{{background:#FFC400;color:#0A0A0A;font-family:'Archivo','NT';font-weight:800;font-size:30px;line-height:1.4;padding:18px 56px;text-align:center}}
 """
 def build(spec):
     e = html.escape
+    if spec.get("type") == "story":
+        pts = "".join(f'<div class="pt"><i></i><div>{e(x)}</div></div>' for x in spec.get("points", []))
+        return (f'<!doctype html><meta charset="utf-8"><style>{CSS}</style><div class="card">'
+                f'<div class="top"><div class="tne">TNE</div><div class="name">TAMIL NEWSLINE EXPRESS</div><div class="date">{e(spec["date_ta"])}</div></div>'
+                f'<div class="story"><div class="tag {e(spec.get("kind","breaking"))}">{e(spec["tag"])}</div>'
+                f'<div class="place">{e(spec.get("place",""))}</div><div class="big">{e(spec["headline"])}</div><div class="rule"></div>'
+                f'<div class="pts">{pts}</div><div class="src">{e(spec["source"])}</div></div>'
+                f'<div class="foot">{e(spec.get("footer","இலங்கை மற்றும் தமிழர் செய்திகள், உடனுக்குடன்"))}</div></div>')
     items = "".join(f'<div class="item"><div class="n">{i+1}</div><div><div class="place">{e(it["place"])}</div>'
                     f'<div class="hl">{e(it["headline"])}</div><div class="src">{e(it["source"])}</div></div></div>'
                     for i, it in enumerate(spec["items"]))
