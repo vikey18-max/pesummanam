@@ -26,3 +26,11 @@ Page: Facebook "Tamil NewsLine Express", Windsor.ai connector `facebook_organic`
 - Look at each PNG before posting: no cut-off text, and no old-style Tamil letter shapes (if Tamil shows in a different, thinner font, the Tamil font did not load; fix it and render again).
 - Save the PNG and spec under `tamil-newsline-express/YYYY-MM-DD/`, commit and push to `main`, then schedule a photo post with the link `https://raw.githubusercontent.com/vikey18-max/pesummanam/main/tamil-newsline-express/YYYY-MM-DD/<file>.png`. Facebook needs the time at least 10 minutes ahead. Times are given to Facebook in UTC (Sri Lanka time minus 5 hours 30 minutes).
 - Before scheduling, list the page's scheduled posts and do not make a second card of the same type for the same day.
+
+## Photos (owner's request, 18 Dec 2026: every card should carry a picture)
+- Add `"photo"` and `"credit"` to the spec; the picture fills the top of the card. With a photo, a story card takes at most 2 points and a headline of 3 lines or fewer.
+- First choice: a fitting topic photo from `photos/` (see `photos/CREDITS.md`). A topic photo illustrates the subject (a fuel pump for a fuel price story); it must not suggest it shows the actual event.
+- Allowed sources for new photos: the owner's own photos; Pexels, Unsplash or Pixabay (free licences); Wikimedia Commons files marked Public domain, CC0 or CC BY (print the credit). Not allowed: photos from news sites, agencies, Facebook pages or Google Images; CC BY-SA or "non-commercial" files; AI-made pictures presented as real scenes.
+- No identifiable private people, no victims, no children, no bodies or blood. Public figures only from Public domain or CC BY sources.
+- When a new photo is added, save it in `photos/` and record it in `photos/CREDITS.md`.
+- If no allowed, fitting photo is available, make the card without a photo. Never post a card with a photo whose source is not recorded.

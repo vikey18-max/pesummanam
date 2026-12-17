@@ -6,6 +6,8 @@ Headlines card spec: {"date_ta": "18 டிசம்பர் 2026", "title": "�
 Single-story card spec: {"type": "story", "kind": "finance" | "breaking", "date_ta": "...",
        "tag": "நிதிச் செய்தி", "place": "கொழும்பு", "headline": "...", "points": ["...", "...", "..."], "source": "..."}
        finance = yellow tag, breaking = red tag. Keep the headline under about 70 characters and 2 to 3 short points.
+Photo (either card type, optional): "photo": "<local image path>", "credit": "படம்: <name / licence>".
+       With a photo the picture fills the top of the card; on a story card use at most 2 points. Without one the card is text only.
 Needs playwright + Chrome and `npm i @fontsource/oswald @fontsource/archivo @fontsource/noto-sans-tamil` next to this file.
 All Tamil is set in Noto Sans Tamil (modern letter forms).
 """
@@ -39,14 +41,27 @@ CSS = f"""
 .pts{{display:flex;flex-direction:column;gap:20px}}
 .pt{{display:flex;gap:20px;font-family:'Archivo','NT';font-weight:600;font-size:36px;line-height:1.45;color:#F2F2F2}}
 .pt i{{flex:none;width:16px;height:16px;background:#FFC400;margin-top:18px}}
+.ph{{position:relative;height:500px;margin-top:28px;background-size:cover;background-position:center}}
+.ph.small{{height:300px}}
+.ph:after{{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,0) 55%,#0A0A0A 100%)}}
+.cr{{position:absolute;right:20px;top:14px;z-index:2;font-family:'Archivo','NT';font-weight:600;font-size:20px;color:#fff;background:rgba(10,10,10,.65);padding:4px 12px}}
+.hasph .story{{justify-content:flex-start;gap:20px;padding-top:6px}} .hasph .big{{font-size:56px}} .hasph .pt{{font-size:32px}} .hasph .tag{{font-size:36px;margin-top:-34px;position:relative;z-index:2}}
+.hasph .title{{margin-top:-40px;position:relative;z-index:2}} .hasph .items{{gap:26px}} .hasph .hl{{font-size:38px}} .hasph .n{{font-size:80px}}
 .foot{{background:#FFC400;color:#0A0A0A;font-family:'Archivo','NT';font-weight:800;font-size:30px;line-height:1.4;padding:18px 56px;text-align:center}}
 """
 def build(spec):
     e = html.escape
+    ph = ""
+    if spec.get("photo"):
+        url = "file://" + os.path.abspath(spec["photo"])
+        small = "" if spec.get("type") == "story" else " small"
+        cr = f'<div class="cr">{e(spec["credit"])}</div>' if spec.get("credit") else ""
+        ph = f'<div class="ph{small}" style="background-image:url(&quot;{e(url)}&quot;)">{cr}</div>'
+    cls = "card hasph" if ph else "card"
     if spec.get("type") == "story":
         pts = "".join(f'<div class="pt"><i></i><div>{e(x)}</div></div>' for x in spec.get("points", []))
-        return (f'<!doctype html><meta charset="utf-8"><style>{CSS}</style><div class="card">'
-                f'<div class="top"><div class="tne">TNE</div><div class="name">TAMIL NEWSLINE EXPRESS</div><div class="date">{e(spec["date_ta"])}</div></div>'
+        return (f'<!doctype html><meta charset="utf-8"><style>{CSS}</style><div class="{cls}">'
+                f'<div class="top"><div class="tne">TNE</div><div class="name">TAMIL NEWSLINE EXPRESS</div><div class="date">{e(spec["date_ta"])}</div></div>{ph}'
                 f'<div class="story"><div class="tag {e(spec.get("kind","breaking"))}">{e(spec["tag"])}</div>'
                 f'<div class="place">{e(spec.get("place",""))}</div><div class="big">{e(spec["headline"])}</div><div class="rule"></div>'
                 f'<div class="pts">{pts}</div><div class="src">{e(spec["source"])}</div></div>'
@@ -54,8 +69,8 @@ def build(spec):
     items = "".join(f'<div class="item"><div class="n">{i+1}</div><div><div class="place">{e(it["place"])}</div>'
                     f'<div class="hl">{e(it["headline"])}</div><div class="src">{e(it["source"])}</div></div></div>'
                     for i, it in enumerate(spec["items"]))
-    return (f'<!doctype html><meta charset="utf-8"><style>{CSS}</style><div class="card">'
-            f'<div class="top"><div class="tne">TNE</div><div class="name">TAMIL NEWSLINE EXPRESS</div><div class="date">{e(spec["date_ta"])}</div></div>'
+    return (f'<!doctype html><meta charset="utf-8"><style>{CSS}</style><div class="{cls}">'
+            f'<div class="top"><div class="tne">TNE</div><div class="name">TAMIL NEWSLINE EXPRESS</div><div class="date">{e(spec["date_ta"])}</div></div>{ph}'
             f'<div class="title"><div>{e(spec["title"])}</div></div><div class="items">{items}</div>'
             f'<div class="foot">{e(spec.get("footer","இலங்கை மற்றும் தமிழர் செய்திகள், உடனுக்குடன்"))}</div></div>')
 if __name__ == "__main__":
