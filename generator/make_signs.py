@@ -763,7 +763,9 @@ def render_frame(bg, logo, spec, sc, t_in, T, idx, n_signs, prev_alpha):
     CUR_T = t_in
     fn = SCENES[sc["kind"]]
     P, props, floor_at = fn(t_in, T)
-    fade_in = ease(t_in / 0.35); fade_out = 1 - ease((t_in - (T - 0.3)) / 0.3)
+    # the hook is the first scene: its first frame is the reel's cover, so it must be complete at t=0 (no fade-in)
+    first = sc["kind"] == "hook"
+    fade_in = 1.0 if first else ease(t_in / 0.35); fade_out = 1 - ease((t_in - (T - 0.3)) / 0.3)
     a = fade_in * fade_out
     layer = Image.new("RGBA", (W * SS, (LY1 - LY0) * SS), (0, 0, 0, 0)); d = ImageDraw.Draw(layer)
     G = []
@@ -790,7 +792,7 @@ def render_frame(bg, logo, spec, sc, t_in, T, idx, n_signs, prev_alpha):
     # text
     ta = 255 * ease((t_in - 0.15) / 0.45) * fade_out
     if sc["kind"] == "hook":
-        draw_text(img, sc["text"], 360 - 10 * (1 - ease(t_in / 0.6)), 64, ta, FONT_X)
+        draw_text(img, sc["text"], 360, 64, 255 * fade_out, FONT_X)
     elif sc["kind"] in ("outro", "tip"):
         draw_text(img, sc["text"], 380, 56, ta)
     else:

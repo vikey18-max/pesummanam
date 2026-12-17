@@ -8,6 +8,7 @@ Tamil motivational reels for the Facebook page "Pesum Manam" (பேசும்
 - A spec is a list of scenes: `hook`, then content scenes, then `outro`. Optional `tip` scene (advice line, no progress dot). `"face": -1` makes the mascot look left.
 - Each scene kind is a function `sc_<kind>(t, T)` registered in `SCENES`. A new idea needs a new scene function.
 - Layout: text sits at y 430-800 (up to 4 lines), so props must stay below y 830. Floor is y 1330. Keep sentences short (3 lines or fewer is best).
+- Cover: Facebook shows the first frame as the reel's cover. The hook scene therefore draws its full title and the mascot at t=0 with no fade-in. Never start a reel on an empty frame; check with `STILLS=0`.
 - Look: dark green theme, cream sprout mascot, logo top right, soft piano. Never the old gold stick figure or brown theme.
 - Tamil: modern script only (Noto Sans Tamil). No old-style letter forms.
 - Videos go in `reels/` and are posted from their raw.githubusercontent.com links.
