@@ -7,6 +7,7 @@
 | 2026-12-17 20:00 | emotional | இன்று உங்களுக்கு நீங்களே சொல்ல வேண்டிய 4 வார்த்தைகள் | lookback, putdown, umbrella, door |
 | 2026-12-18 07:00 | self-development | வாழ்க்கையை மாற்றும் 4 சிறிய பழக்கங்கள் | sunrise, books, walkpath, heart |
 | 2026-12-18 13:00 | psychology facts | மனதைப் பற்றிய 4 உளவியல் உண்மைகள் (Zeigarnik effect, negativity bias, spotlight effect, helping others) | unfinished, negbias, spotlight, help |
+| 2026-12-18 20:00 | emotional | ஓய்வெடுக்கத் தயங்குபவர்களுக்கு 4 நினைவூட்டல்கள் | recharge, cup, breathe, sitrest |
 | reserved for voice-over (script 01) | self-development | தள்ளிப்போடுவதை நிறுத்த 4 வழிகள் | not built yet |
 | reserved for voice-over (script 02) | psychology facts | நினைவாற்றல் பற்றிய 4 உண்மைகள் | not built yet |
 | reserved for voice-over (script 03) | emotional | தனிமையாக உணரும்போது 4 வரிகள் | not built yet |
