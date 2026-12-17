@@ -1,0 +1,14 @@
+# Pesum Manam reel generator
+
+Tamil motivational reels for the Facebook page "Pesum Manam" (பேசும் மனம்). Everything is drawn in code.
+
+- Render: `python3 make_signs.py specs/<spec>.json out.mp4` (about 60-90 s for a 25 s reel; needs Pillow with raqm, numpy, ffmpeg).
+- Preview stills: `STILLS=5.5,10.1,14.7,19.3 python3 make_signs.py specs/<spec>.json x.mp4` writes PNGs to /tmp/signs.
+- Do not render two reels at the same time (they share /tmp/signs/music.wav).
+- A spec is a list of scenes: `hook`, then content scenes, then `outro`. Optional `tip` scene (advice line, no progress dot). `"face": -1` makes the mascot look left.
+- Each scene kind is a function `sc_<kind>(t, T)` registered in `SCENES`. A new idea needs a new scene function.
+- Layout: text sits at y 430-800 (up to 4 lines), so props must stay below y 830. Floor is y 1330. Keep sentences short (3 lines or fewer is best).
+- Look: dark green theme, cream sprout mascot, logo top right, soft piano. Never the old gold stick figure or brown theme.
+- Tamil: modern script only (Noto Sans Tamil). No old-style letter forms.
+- Videos go in `reels/` and are posted from their raw.githubusercontent.com links.
+- `topics-log.md` lists every topic and scene already used. Do not repeat them.
