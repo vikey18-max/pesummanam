@@ -6,7 +6,8 @@ Headlines card spec: {"date_ta": "18 டிசம்பர் 2026", "title": "�
 Single-story card spec: {"type": "story", "kind": "finance" | "breaking", "date_ta": "...",
        "tag": "நிதிச் செய்தி", "place": "கொழும்பு", "headline": "...", "points": ["...", "...", "..."], "source": "..."}
        finance = yellow tag, breaking = red tag. Keep the headline under about 70 characters and 2 to 3 short points.
-Photo (either card type, optional): "photo": "<local image path>", "credit": "படம்: <name / licence>".
+Photo (either card type, optional): "photo": "lib:<id>" takes a photo and its credit line from the library in photos/
+       (find one with `python3 photos/tne_photos.py find <words>`), or "photo": "<local image path>", "credit": "படம்: <name / licence>".
        With a photo the picture fills the top of the card; on a story card use at most 2 points. Without one the card is text only.
 Needs playwright + Chrome and `npm i @fontsource/oswald @fontsource/archivo @fontsource/noto-sans-tamil` next to this file.
 All Tamil is set in Noto Sans Tamil (modern letter forms).
@@ -52,6 +53,9 @@ CSS = f"""
 def build(spec):
     e = html.escape
     ph = ""
+    if str(spec.get("photo", "")).startswith("lib:"):   # photo from the library: photos/library.json
+        sys.path.insert(0, os.path.join(H, "photos")); import tne_photos
+        p = tne_photos.get(spec["photo"][4:]); spec = dict(spec, photo=p["path"], credit=spec.get("credit") or p["credit"])
     if spec.get("photo"):
         url = "file://" + os.path.abspath(spec["photo"])
         small = "" if spec.get("type") == "story" else " small"

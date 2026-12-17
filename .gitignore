@@ -1,0 +1,6 @@
+__pycache__/
+node_modules/
+_card.html
+_dl.jpg
+package.json
+package-lock.json
