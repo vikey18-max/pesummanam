@@ -34,3 +34,12 @@ Page: Facebook "Tamil NewsLine Express", Windsor.ai connector `facebook_organic`
 - No identifiable private people, no victims, no children, no bodies or blood. Public figures only from Public domain or CC BY sources.
 - When a new photo is added, save it in `photos/` and record it in `photos/CREDITS.md`.
 - If no allowed, fitting photo is available, make the card without a photo. Never post a card with a photo whose source is not recorded.
+
+### Getting a photo from Wikimedia Commons (allowed in the owner's network settings since 18 Dec 2026)
+- Look in `photos/` first. If no topic photo fits, fetch one and add it to the library, so the library grows over time.
+- Search (one request at a time, with a descriptive User-Agent; stop if the API answers "too many requests"):
+  `curl -s -A "TNE-cards/1.0 (Facebook page photo library)" "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=filetype:bitmap+haslicense:unrestricted+<words>&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist&iiurlwidth=1600&format=json"`
+- Use only results whose LicenseShortName is Public domain, CC0 or CC BY (any version). Skip CC BY-SA and anything else. Pick a landscape photo at least 1200 px wide, then download its `thumburl` with the same User-Agent.
+- Look at the photo before using it: it must clearly show the topic, with no identifiable private people.
+- Credit line on the card: `படம்: <Artist> / Wikimedia Commons (<licence>)`; for public domain, `படம்: Wikimedia Commons`.
+- Both `commons.wikimedia.org` and `upload.wikimedia.org` must be reachable. If the download is blocked, make the card without a photo and say so in the report.
