@@ -254,7 +254,9 @@ def flat(_x): return FLOOR
 
 
 def sc_hook(t, T):
-    P = mix(pose(x=540, fua=6, bua=-6), pose(x=540, fua=-128, ffa=-140, bua=128, bfa=140, headtilt=-10), (t - 1.2) / 0.8)
+    # arms go up early so a short hook (about 1.6 s) still shows the full move
+    t0, dd = min(1.2, T * 0.2), min(0.8, T * 0.35)
+    P = mix(pose(x=540, fua=6, bua=-6), pose(x=540, fua=-128, ffa=-140, bua=128, bfa=140, headtilt=-10), (t - t0) / dd)
     def props(d, layer, G):
         G.append((540, FLOOR - 210, 340, 0.30 + 0.05 * math.sin(t * 2)))
     return P, props, flat
