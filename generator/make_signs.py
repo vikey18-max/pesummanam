@@ -691,6 +691,125 @@ SCENES.update({"sunrise": sc_sunrise, "books": sc_books, "walkpath": sc_walkpath
                "lookback": sc_lookback, "putdown": sc_putdown, "umbrella": sc_umbrella, "door": sc_door})
 
 
+# ---------------- scenes: 2026-12-18 emotional (permission to rest) ----------------
+WATER = (140, 205, 228)
+
+
+def sc_recharge(t, T):
+    """Tired mascot straightens up as a big battery beside it fills."""
+    g = ease((t - 0.2) / 1.2)
+    P = mix(pose(x=330, torso=12, headtilt=22, fua=14, ffa=8, bua=4, bfa=2),
+            pose(x=330, torso=0, headtilt=-6, fua=58, ffa=118, bua=-8, bfa=-4), g)
+    def props(d, layer, G):
+        x0, x1, top = 640, 860, FLOOR - 400
+        d.rounded_rectangle([*S2(710, top - 26), *S2(790, top + 6)], radius=8 * SS, fill=PROP + (255,))
+        d.rounded_rectangle([*S2(x0, top), *S2(x1, FLOOR)], radius=22 * SS, fill=PROP_D + (255,), outline=PROP + (255,), width=7 * SS)
+        for k in range(4):
+            u = ease((g * 4 - k) / 1.0)
+            if u <= 0: continue
+            y1 = FLOOR - 22 - k * 92; y0 = y1 - 76
+            c = tuple(int(lerp(PROP[i], GOLD[i], u)) for i in range(3))
+            d.rounded_rectangle([*S2(x0 + 24, y0), *S2(x1 - 24, y1)], radius=10 * SS, fill=c + (int(255 * u),))
+        G.append((750, FLOOR - 200, 300, 0.12 + 0.36 * g))
+        if g >= 1:
+            for k in range(6):
+                u = ((t - 1.4) * 0.6 + k / 6) % 1; ang = k * 1.05
+                star(d, 750 + (170 + 40 * u) * math.cos(ang), FLOOR - 200 + (220 + 40 * u) * math.sin(ang) * 0.9, 12 * math.sin(math.pi * u), 255 * math.sin(math.pi * u), ang)
+    return P, props, flat
+
+
+def sc_cup(t, T):
+    """Mascot pours from a jug; the empty cup fills and glows."""
+    g = ease((t - 0.25) / 1.15)
+    tilt = ease(t / 0.3) * (1 - ease((t - 1.5) / 0.4))
+    P = pose(x=340, torso=2, fua=lerp(70, 96, tilt), ffa=lerp(92, 112, tilt), bua=-8, bfa=-4, headtilt=10)
+    def props(d, layer, G):
+        J = place(P, flat); hx, hy = J["fha"]
+        cx, ptop = 610, FLOOR - 110
+        d.rounded_rectangle([*S2(cx - 110, ptop), *S2(cx + 110, FLOOR)], radius=10 * SS, fill=PROP_D + (255,))
+        d.line([S2(cx - 110, ptop), S2(cx + 110, ptop)], fill=PROP + (255,), width=6 * SS)
+        ct, cb, hw = ptop - 120, ptop - 4, 78
+        lvl = lerp(cb - 8, ct + 16, g)
+        if tilt > 0.5 and g < 1:
+            d.line([S2(hx + 74, hy + 18), S2(cx - 10, hy + 60), S2(cx - 6, lvl)], fill=WATER + (235,), width=9 * SS, joint="curve")
+        # cup: wider at the rim, with a handle
+        bw = hw - 22
+        d.arc([*S2(cx + hw - 26, ct + 22), *S2(cx + hw + 44, cb - 30)], -90, 90, fill=CREAM + (255,), width=10 * SS)
+        d.polygon([S2(cx - hw, ct), S2(cx + hw, ct), S2(cx + bw, cb), S2(cx - bw, cb)], fill=(50, 84, 72, 255))
+        if g > 0:
+            f = (cb - lvl) / (cb - ct); wl = bw + (hw - bw) * f
+            d.polygon([S2(cx - wl, lvl), S2(cx + wl, lvl), S2(cx + bw, cb), S2(cx - bw, cb)], fill=WATER + (255,))
+            d.line([S2(cx - wl + 8, lvl), S2(cx + wl - 8, lvl)], fill=(215, 240, 248, 255), width=5 * SS)
+        d.line([S2(cx - hw, ct), S2(cx - bw, cb), S2(cx + bw, cb), S2(cx + hw, ct)], fill=CREAM + (255,), width=8 * SS, joint="curve")
+        d.line([S2(cx - hw - 6, ct), S2(cx + hw + 6, ct)], fill=CREAM + (255,), width=8 * SS)
+        # jug in the hand, tipping towards the cup
+        a = math.radians(-34 * tilt); ca, sa = math.cos(a), math.sin(a)
+        def R(px, py): return S2(hx + px * ca + py * sa, hy - px * sa + py * ca)
+        d.line([R(2, -52), R(-34, -40), R(-34, 8), R(2, 20)], fill=LEAF_D + (255,), width=10 * SS, joint="curve")
+        d.polygon([R(0, -70), R(60, -70), R(92, -84), R(72, -48), R(78, 34), R(-6, 34)], fill=LEAF + (255,), outline=OUTL + (255,))
+        d.line([R(6, -44), R(66, -44)], fill=LEAF_D + (255,), width=6 * SS)
+        G.append((cx, ct + 50, 230, 0.10 + 0.40 * g))
+        if g >= 1:
+            for k in range(5):
+                u = ((t - 1.4) * 0.55 + k / 5) % 1
+                r = 5; px = cx - 60 + k * 30; py = ct - 20 - 110 * u
+                d.ellipse([*S2(px - r, py - r), *S2(px + r, py + r)], fill=(200, 255, 220, int(200 * math.sin(math.pi * u))))
+    return P, props, flat
+
+
+def sc_breathe(t, T):
+    """Walks, stops, and takes one long breath: arms open, soft rings spread out."""
+    stop = ease((t - 0.35) / 0.4)
+    br = ease((t - 0.6) / 0.8) * (0.85 + 0.15 * math.sin((t - 1.4) * 2.2) if t > 1.4 else 1)
+    A = walk(540, t * 6.0, amp=24)
+    B = pose(x=540, torso=-2, headtilt=-14, fua=lerp(10, -78, br), ffa=lerp(6, -96, br), bua=lerp(-10, 78, br), bfa=lerp(-6, 96, br), lift=8 * br)
+    P = mix(A, B, stop)
+    def props(d, layer, G):
+        cx, cy = 540, FLOOR - 250
+        for k in range(3):
+            u = ((t - 0.7) * 0.55 - k * 0.33)
+            if u <= 0: continue
+            u = u % 1; r = 110 + 150 * u; a = int(170 * math.sin(math.pi * u))
+            d.ellipse([*S2(cx - r * 1.5, cy - r * 0.92), *S2(cx + r * 1.5, cy + r * 0.92)], outline=GLOWC + (a,), width=5 * SS)
+        for k in range(7):
+            u = (t * 0.22 + k / 7) % 1
+            px = 90 + (k * 157) % 900 + 40 * math.sin(t * 1.4 + k); py = 860 + 440 * u; ang = t * 1.6 + k
+            ax, ay = 20 * math.cos(ang), 11 * math.sin(ang)
+            d.polygon([S2(px - ax, py - ay), S2(px + ay * 0.6, py - ax * 0.4), S2(px + ax, py + ay), S2(px - ay * 0.6, py + ax * 0.4)],
+                      fill=(LEAF if k % 2 else LEAF_D) + (int(210 * math.sin(math.pi * u)),))
+        G.append((cx, cy, 250 + 60 * br, 0.16 + 0.22 * br))
+    return P, props, flat
+
+
+def sc_sitrest(t, T):
+    """Hurrying mascot slows down and sits on the floor against a cushion."""
+    g = ease((t - 0.45) / 0.8)
+    A = walk(520, t * 9.0, amp=30); A["y"] = FLOOR - 158; A["torso"] = 10
+    B = pose(x=520, y=FLOOR - 58 + 2 * math.sin(t * 2.0), torso=-8, headtilt=-6, fth=75, fsh=80, bth=68, bsh=86,
+             fua=24, ffa=72, bua=-34, bfa=-6)
+    P = mix(A, B, g)
+    def props(d, layer, G):
+        # cushion behind the back
+        a = int(255 * ease(t / 0.4))
+        d.rounded_rectangle([*S2(376, FLOOR - 150), *S2(470, FLOOR - 4)], radius=34 * SS, fill=LEAF_D + (a,), outline=OUTL + (a,), width=4 * SS)
+        d.line([S2(400, FLOOR - 108), S2(446, FLOOR - 108)], fill=LEAF + (a,), width=6 * SS)
+        d.line([S2(400, FLOOR - 58), S2(446, FLOOR - 58)], fill=LEAF + (a,), width=6 * SS)
+        # hurry marks while running, fading as it settles
+        for k in range(3):
+            y = FLOOR - 120 - k * 70; x = 330 - 30 * ((t * 3 + k * 0.4) % 1)
+            d.line([S2(x - 90, y), S2(x, y)], fill=CREAM_D + (int(200 * (1 - g)),), width=6 * SS)
+        G.append((540, FLOOR - 170, 300, 0.10 + 0.30 * g))
+        if g > 0.6:
+            for k in range(7):
+                u = ((t - 1.0) * 0.4 + k / 7) % 1
+                px = 380 + (k * 83) % 400; py = FLOOR - 250 - 200 * u; r = 5
+                d.ellipse([*S2(px - r, py - r), *S2(px + r, py + r)], fill=(200, 255, 200, int(190 * math.sin(math.pi * u))))
+    return P, props, flat
+
+
+SCENES.update({"recharge": sc_recharge, "cup": sc_cup, "breathe": sc_breathe, "sitrest": sc_sitrest})
+
+
 # ---------------- text ----------------
 def wrap(d, s, font, maxw):
     words, lines, cur = s.split(), [], ""
