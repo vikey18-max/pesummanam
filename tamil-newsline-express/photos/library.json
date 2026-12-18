@@ -240,6 +240,21 @@
   "height": 1107
  },
  {
+  "id": "coconut",
+  "group": "topics",
+  "file": "coconut.jpg",
+  "ta": "தேங்காய்",
+  "tags": "coconut price coconut oil food தேங்காய் விலை தேங்காய் எண்ணெய்",
+  "shows": "A halved coconut",
+  "licence": "CC BY 2.0",
+  "licence_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Hafiz Issadeen",
+  "credit": "படம்: Hafiz Issadeen / Wikimedia Commons (CC BY 2.0)",
+  "source": "https://commons.wikimedia.org/wiki/File:Coconut_(4031507140).jpg",
+  "width": 1600,
+  "height": 1067
+ },
+ {
   "id": "colombo-fort-station",
   "group": "topics",
   "file": "colombo-fort-station.jpg",

@@ -21,6 +21,7 @@ In a card spec use `"photo": "lib:<id>"`. A topic photo illustrates the subject;
 | hill-country | hill-country.jpg | Ella Gap valley in the hill country | CC BY 4.0 | படம்: Vyacheslav Argenberg / Wikimedia Commons (CC BY 4.0) | https://commons.wikimedia.org/wiki/File:Ella_Gap_(Valley),_Sri_Lanka.jpg |
 | kandy | kandy.jpg | Kandy Lake | CC BY 2.0 | படம்: Jamie Hamilton / Wikimedia Commons (CC BY 2.0) | https://commons.wikimedia.org/wiki/File:Kandy_Lake_(6284539248).jpg |
 | bus | bus.jpg | Private bus in Colombo | CC BY 4.0 | படம்: Jakub Hałun / Wikimedia Commons (CC BY 4.0) | https://commons.wikimedia.org/wiki/File:Bus_in_Colombo,_Sri_Lanka,_20260129_084712.jpg |
+| coconut | coconut.jpg | A halved coconut | CC BY 2.0 | படம்: Hafiz Issadeen / Wikimedia Commons (CC BY 2.0) | https://commons.wikimedia.org/wiki/File:Coconut_(4031507140).jpg |
 | colombo-fort-station | colombo-fort-station.jpg | Colombo Fort railway station entrance | CC BY 3.0 | படம்: Pol van den Scheetek… / Wikimedia Commons (CC BY 3.0) | https://commons.wikimedia.org/wiki/File:Fort_Railway_Station_2012_-_panoramio.jpg |
 | fish | fish.jpg | Fresh fish at the fish market in Galle | CC0 | படம்: Dudva / Wikimedia Commons (CC0) | https://commons.wikimedia.org/wiki/File:Fish_market_in_Galle_2.jpg |
 | fishing-boats | fishing-boats.jpg | Fishing boats in Jaffna fishing harbour | CC0 | படம்: Rudolph.A.furtado / Wikimedia Commons (CC0) | https://commons.wikimedia.org/wiki/File:Jaffna_Fishing_harbour..jpg |
