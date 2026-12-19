@@ -1,0 +1,94 @@
+{
+ "out": "Lanka-Unseen-Idalgashinna-mist-reel.mp4",
+ "music": "d",
+ "lines": [
+  "One minute you can see for miles. The next, you're inside a cloud.",
+  "This is Idalgashinna, a tiny railway village on a ridge near Haputale.",
+  "On a clear day, locals say you can see across several districts, all the way to the southern sea.",
+  "Step off the train, and just watch the weather move.",
+  "Be patient. The mist lifts, and the view comes back."
+ ],
+ "segs": [
+  [
+   0,
+   "IMG_7173",
+   15.0,
+   0.5,
+   "crop=1215:2160:600:0",
+   "One minute you can see for miles.",
+   "IDALGASHINNA · SRI LANKA"
+  ],
+  [
+   0,
+   "IMG_7172",
+   1.0,
+   0.5,
+   "crop=1215:2160:1300:0",
+   "The next, you're inside a cloud.",
+   null
+  ],
+  [
+   1,
+   "IMG_7184_4",
+   31.0,
+   0.55,
+   null,
+   "Idalgashinna, a tiny railway village",
+   null
+  ],
+  [
+   1,
+   "IMG_7172",
+   11.0,
+   0.45,
+   "crop=1215:2160:2000:0",
+   "on a ridge near Haputale.",
+   null
+  ],
+  [
+   2,
+   "IMG_7172",
+   20.5,
+   0.5,
+   "crop=1215:2160:600:0",
+   "On a clear day, locals say you can see several districts,",
+   null
+  ],
+  [
+   2,
+   "IMG_7184_4",
+   1.0,
+   0.5,
+   null,
+   "all the way to the southern sea.",
+   null
+  ],
+  [
+   3,
+   "IMG_7168",
+   2.0,
+   0.5,
+   null,
+   "Step off the train.",
+   null
+  ],
+  [
+   3,
+   "IMG_7184_4",
+   22.0,
+   0.5,
+   null,
+   "Just watch the weather move.",
+   null
+  ],
+  [
+   4,
+   "IMG_7173",
+   18.0,
+   1,
+   "crop=1215:2160:600:0",
+   "Be patient. The mist lifts, and the view comes back.",
+   "TIP · COME BY TRAIN"
+  ]
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "out": "Lanka-Unseen-Horton-Plains-reel.mp4",
+ "eq": [
+  1.08,
+  1.18
+ ],
+ "music": "b",
+ "lines": [
+  "Everyone comes to Horton Plains for the view at World's End.",
+  "We got rain and mist instead. And it was better.",
+  "Because the sambar don't mind the weather. Sri Lanka's largest deer, grazing in herds, more than two thousand metres above the sea.",
+  "So pack a rain jacket, come early, keep your distance, and never feed them.",
+  "Rain or shine, Horton Plains is worth the trip."
+ ],
+ "segs": [
+  [
+   0,
+   "IMG_9871",
+   0.6,
+   1,
+   "crop=1215:2160:1159:0",
+   "Everyone comes to Horton Plains for the view.",
+   "HORTON PLAINS · SRI LANKA"
+  ],
+  [
+   1,
+   "IMG_9879",
+   3.0,
+   1,
+   null,
+   "We got rain and mist instead. It was better.",
+   null
+  ],
+  [
+   2,
+   "IMG_9869",
+   9.5,
+   0.56,
+   "crop=1215:2160:'900+(2625-900)*t/{D}':0",
+   "The sambar don't mind the weather.",
+   null
+  ],
+  [
+   2,
+   "IMG_9871",
+   5.5,
+   0.44,
+   "crop=945:1680:1420:400",
+   "Sri Lanka's largest deer, grazing 2,000 m above the sea.",
+   null
+  ],
+  [
+   3,
+   "IMG_9888",
+   29.5,
+   1,
+   null,
+   "Pack a rain jacket. Come early. Never feed them.",
+   "TIPS"
+  ],
+  [
+   4,
+   "IMG_9869",
+   20.5,
+   1,
+   "crop=1215:2160:1000:0",
+   "Rain or shine, Horton Plains is worth the trip.",
+   null
+  ]
+ ]
+}

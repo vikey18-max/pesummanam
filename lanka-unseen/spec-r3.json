@@ -1,0 +1,94 @@
+{
+ "out": "Lanka-Unseen-Udaweriya-reel.mp4",
+ "music": "c",
+ "lines": [
+  "Most people rush along this road to reach Horton Plains.",
+  "Slow down. This is Udaweriya, a tea estate village on the way to World's End.",
+  "Pine forest, terraced farms, and mountains fading into the mist.",
+  "Stop the car. Walk a little. Breathe.",
+  "The journey is part of the trip. Don't sleep through it."
+ ],
+ "segs": [
+  [
+   0,
+   "IMG_8782",
+   9.3,
+   1,
+   "crop=864:1536:1680:60",
+   "Most people rush along this road to reach Horton Plains.",
+   "UDAWERIYA ESTATE"
+  ],
+  [
+   1,
+   "IMG_8963",
+   0.3,
+   0.5,
+   "crop=1215:2160:900:0",
+   "Slow down. This is Udaweriya.",
+   null
+  ],
+  [
+   1,
+   "IMG_8963",
+   10.5,
+   0.5,
+   "crop=1215:2160:1300:0",
+   "A tea estate village on the way to World's End.",
+   null
+  ],
+  [
+   2,
+   "IMG_8782",
+   13.0,
+   0.3,
+   "crop=864:1536:1680:60",
+   "Pine forest.",
+   null
+  ],
+  [
+   2,
+   "IMG_8963",
+   4.0,
+   0.35,
+   "crop=1215:2160:2300:0",
+   "Terraced farms.",
+   null
+  ],
+  [
+   2,
+   "c3d25d92-IMG_8632",
+   0.2,
+   0.35,
+   "crop=607:1080:880:0",
+   "Mountains fading into the mist.",
+   null
+  ],
+  [
+   3,
+   "IMG_8963",
+   7.5,
+   0.55,
+   "crop=1215:2160:1300:0",
+   "Stop the car. Walk a little.",
+   null
+  ],
+  [
+   3,
+   "c3d25d92-IMG_8632",
+   3.3,
+   0.45,
+   "crop=607:1080:0:0",
+   "Breathe.",
+   null
+  ],
+  [
+   4,
+   "IMG_8782",
+   14.5,
+   1,
+   "crop=864:1536:1680:60",
+   "The journey is part of the trip. Don't sleep through it.",
+   "TIP · TAKE THE SLOW ROAD"
+  ]
+ ]
+}

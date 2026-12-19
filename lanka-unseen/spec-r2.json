@@ -1,0 +1,76 @@
+{
+ "out": "Lanka-Unseen-Idalgashinna-reel.mp4",
+ "music": "a",
+ "lines": [
+  "This little path through the tea leads somewhere special.",
+  "Idalgashinna, near Haputale. Sixteen hundred metres up, and above the clouds.",
+  "Far below, the main road from Colombo winds through the hills.",
+  "Look up, and you might catch the moon in a bright blue sky.",
+  "Come on a clear morning, before the mist rolls in, and take your time."
+ ],
+ "segs": [
+  [
+   0,
+   "IMG_0911",
+   8.0,
+   1,
+   null,
+   "This path through the tea leads somewhere special.",
+   "IDALGASHINNA · HAPUTALE"
+  ],
+  [
+   1,
+   "IMG_0911",
+   16.5,
+   0.42,
+   null,
+   "Idalgashinna, near Haputale.",
+   null
+  ],
+  [
+   1,
+   "IMG_0911",
+   26.0,
+   0.58,
+   null,
+   "1,600 m up, above the clouds.",
+   null
+  ],
+  [
+   2,
+   "IMG_0911",
+   35.3,
+   1,
+   "crop=1512:2688:324:700",
+   "Far below, the main road from Colombo winds through the hills.",
+   null
+  ],
+  [
+   3,
+   "IMG_0915",
+   0.5,
+   0.4,
+   "crop=1215:2160:1300:0",
+   "Look up.",
+   null
+  ],
+  [
+   3,
+   "IMG_0915",
+   10.0,
+   0.6,
+   "crop=1080:1920:1300:150",
+   "The moon in a bright blue sky.",
+   null
+  ],
+  [
+   4,
+   "IMG_0911",
+   29.3,
+   1,
+   null,
+   "Come on a clear morning, and take your time.",
+   "TIP"
+  ]
+ ]
+}
