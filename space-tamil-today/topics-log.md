@@ -14,3 +14,7 @@
 | 2026-12-19 | card 13:00 | Hera images Didymos/Dimorphos from 17 km (Dec 13 image, ESA Dec 17) | ESA |
 | 2026-12-19 | card 19:30 | SkyFall Mars helicopters: first wind tunnel rotor tests done | NASA |
 | 2026-12-19 | reel 20:30 | Hera images Didymos/Dimorphos from 17 km | ESA |
+| 2026-12-20 | card 07:30 | MetOp-SG-B1 launch on Ariane 6 rescheduled to Dec 22 (weather) | ESA |
+| 2026-12-20 | card 13:00 | Crew-13 Dragon port relocation on ISS, Dec 21 | NASA |
+| 2026-12-20 | card 19:30 | NIAC Phase II: 11 advanced concepts selected (Dec 18) | NASA |
+| 2026-12-20 | reel 20:30 | Crew-13 Dragon port relocation on ISS, Dec 21 | NASA |
