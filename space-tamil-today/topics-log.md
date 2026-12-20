@@ -19,3 +19,7 @@
 | 2026-12-20 | card 19:30 | NIAC Phase II: 11 advanced concepts selected (Dec 18) | NASA |
 | 2026-12-20 | reel 20:30 | Crew-13 Dragon port relocation on ISS, Dec 21 | NASA |
 | 2026-12-20 | extra card | Webb's view of the newborn star HH 30 (ESA image from Feb 2025; posted at the owner's request, first card in the poster style) | ESA/Webb |
+| 2026-12-21 | card 07:30 | Hubble: Northern Coalsack dark nebula and its frEGGs (released Dec 15) | NASA |
+| 2026-12-21 | card 13:00 | Dragonfly: DraGNS spectrometer integrated (late Nov); launch Jul 2028 (artist's concept image) | NASA |
+| 2026-12-21 | card 19:30 | ISS Expedition 75 festive holiday portrait (photo Dec 14) | NASA |
+| 2026-12-21 | reel 20:30 | Hubble: Northern Coalsack dark nebula | NASA |
