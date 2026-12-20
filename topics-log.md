@@ -8,6 +8,9 @@
 | 2026-12-18 07:00 | self-development | வாழ்க்கையை மாற்றும் 4 சிறிய பழக்கங்கள் | sunrise, books, walkpath, heart |
 | 2026-12-18 13:00 | psychology facts | மனதைப் பற்றிய 4 உளவியல் உண்மைகள் (Zeigarnik effect, negativity bias, spotlight effect, helping others) | unfinished, negbias, spotlight, help |
 | 2026-12-18 20:00 | emotional | ஓய்வெடுக்கத் தயங்குபவர்களுக்கு 4 நினைவூட்டல்கள் | recharge, cup, breathe, sitrest |
+| 2026-12-21 07:00 | self-development (split-screen) | பெரிய வேலையைத் தொடங்கும்போது | box pile, spinning clock, ticked box |
+| 2026-12-21 13:00 | thinking pattern (split-screen) | யாராவது குறை சொல்லும்போது | scribble speech bubble, second person, circling mini bubbles, green star, steps |
+| 2026-12-21 20:00 | emotional (split-screen) | தூரத்தில் இருப்பவரை நினைக்கும்போது | phone with photo, memory cloud, tears, ring waves, heart speech bubbles |
 | reserved for voice-over (script 01) | self-development | தள்ளிப்போடுவதை நிறுத்த 4 வழிகள் | not built yet |
 | reserved for voice-over (script 02) | psychology facts | நினைவாற்றல் பற்றிய 4 உண்மைகள் | not built yet |
 | reserved for voice-over (script 03) | emotional | தனிமையாக உணரும்போது 4 வரிகள் | not built yet |
