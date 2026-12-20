@@ -14,6 +14,7 @@ from playwright.sync_api import sync_playwright
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 F = "file://" + HERE + "/node_modules/@fontsource/"
+FV = "file://" + HERE + "/node_modules/@fontsource-variable/"
 BG, AMBER, CYAN, PALE = "#060A1C", "#FFB238", "#5EC8E5", "#D7E6F5"
 
 FONTS = f"""
@@ -21,6 +22,8 @@ FONTS = f"""
 @font-face{{font-family:'SG';font-weight:700;src:url('{F}space-grotesk/files/space-grotesk-latin-700-normal.woff2')}}
 @font-face{{font-family:'NT';font-weight:500;src:url('{F}noto-sans-tamil/files/noto-sans-tamil-tamil-500-normal.woff2')}}
 @font-face{{font-family:'NT';font-weight:700;src:url('{F}noto-sans-tamil/files/noto-sans-tamil-tamil-700-normal.woff2')}}
+@font-face{{font-family:'AK';font-weight:100 800;font-stretch:75% 125%;src:url('{FV}anek-tamil/files/anek-tamil-tamil-standard-normal.woff2')}}
+@font-face{{font-family:'AK';font-weight:100 800;font-stretch:75% 125%;src:url('{FV}anek-tamil/files/anek-tamil-latin-standard-normal.woff2');unicode-range:U+0000-00FF,U+2013-2014,U+2018-201D}}
 *{{box-sizing:border-box}} body{{margin:0;background:{BG};color:#fff;font-family:'SG','NT',sans-serif}}
 """
 
@@ -114,6 +117,24 @@ def card_html(c, date_ta, seed):
 </div></body></html>"""
 
 
+def poster_html(c, date_ta, seed):
+    """Full-photo card: big hook headline over the lower part of the picture."""
+    e = html.escape
+    hl = e(c["headline"])
+    if c.get("highlight"):
+        hl = hl.replace(e(c["highlight"]), f'<span style="color:{AMBER};white-space:nowrap">{e(c["highlight"])}</span>')
+    credit = f'<span>{e(c["credit"])}</span>' if c.get("credit") else "<span></span>"
+    return f"""<!doctype html><html lang="ta"><head><meta charset="utf-8"><style>{FONTS}</style></head><body>
+<div style="width:1080px;height:1350px;position:relative;overflow:hidden;background:#000">
+<div style="position:absolute;left:0;top:{c.get("photo_top", 0)}px">{picture(c, 1080, c.get("photo_height", 1080), seed)}</div>
+<div style="position:absolute;left:0;top:640px;width:1080px;height:710px;background:linear-gradient(to bottom, rgba(0,0,0,0), rgba(0,0,0,.88) 42%, #000 70%)"></div>
+<div style="position:absolute;left:0;top:0;width:1080px;height:170px;background:linear-gradient(to bottom, rgba(0,0,0,.8), rgba(0,0,0,0))"></div>
+<div style="position:absolute;left:48px;top:36px">{brand(34)}</div>
+<div style="position:absolute;left:64px;right:64px;bottom:108px;text-align:center;font-family:'AK','NT';font-weight:800;font-stretch:75%;font-size:{c.get("headline_size", 84)}px;line-height:1.3;color:#FFF3E6;text-shadow:0 2px 14px #000">{hl}</div>
+<div style="position:absolute;left:56px;right:56px;bottom:38px;display:flex;justify-content:space-between;font-weight:500;font-size:24px;color:#B9C7DD">{credit}<span>{e(date_ta)}</span></div>
+</div></body></html>"""
+
+
 def scene_html(text, item, i, n, seed):
     e = html.escape
     last = i == n - 1
@@ -168,7 +189,7 @@ def main(spec_path, outdir):
             pg.goto("file://" + os.path.abspath(f)); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(300)
             pg.screenshot(path=png, type="png" if png.endswith("png") else "jpeg"); pg.close()
         for i, c in enumerate(spec.get("cards", [])):
-            shot(card_html(c, spec["date_ta"], 11 + i), 1080, 1350, os.path.join(outdir, f'card-{c["id"]}.png'))
+            shot((poster_html if c.get("style") == "poster" else card_html)(c, spec["date_ta"], 11 + i), 1080, 1350, os.path.join(outdir, f'card-{c["id"]}.png'))
         reel = spec.get("reel")
         scenes = []
         if reel:
