@@ -7,8 +7,8 @@ from kokoro_onnx import Kokoro
 HERE=os.path.dirname(os.path.abspath(__file__)); U="/mnt/user-data/uploads/"; W,H=1080,1920
 CREAM=(246,241,228,255); GOLD=(242,169,59,255)
 # place names: what the voice would say by default -> phonemes checked with the owner's Tamil spelling
-SAY={"ˈaɪdɐlɡˌaʃɪnə":"ˈɪdɐlɡɐʃˌɪnə","hˈapjuːtˌeɪl":"hˈʌpʊtɐlˌaɪ","jˈuːdɐwəɹˌɪjə":"ˈʊdɐvˌeɪɹɪjə"}
-NAMES={"Idalgashinna":"ˈɪdɐlɡɐʃˌɪnə","Haputale":"hˈʌpʊtɐlˌaɪ","Udaweriya":"ˈʊdɐvˌeɪɹɪjə"}
+SAY={"ˈaɪdɐlɡˌaʃɪnə":"ˈɪdɐlɡɐʃˌɪnə","hˈapjuːtˌeɪl":"hˈʌpʊtɐlˌaɪ","jˈuːdɐwəɹˌɪjə":"ˈʊdɐvˌeɪɹɪjə","wˌɛlɪmˈɑːdə":"vˈɛlɪmɐdə"}
+NAMES={"Idalgashinna":"ˈɪdɐlɡɐʃˌɪnə","Haputale":"hˈʌpʊtɐlˌaɪ","Udaweriya":"ˈʊdɐvˌeɪɹɪjə","Welimada":"vˈɛlɪmɐdə"}
 def font(w,s): return ImageFont.truetype(f"{HERE}/outfit-{w}.ttf",s)
 emb=Image.open(f"{HERE}/emblem.png").convert("RGBA")
 def grad(img,y0,y1,a1,top=False):
@@ -57,7 +57,7 @@ def main(specf):
         dur=round(ld[li]*share*30)/30; total+=dur
         overlay(f"ov{i}.png",cap,kick,end_sub=sp.get("end_sub","Follow Lanka Unseen for more") if i==len(S)-1 else None)
         vf=(crop.replace("{D}",str(dur))+"," if crop else "")+f"scale=1080:1920:flags=bicubic,eq=contrast={c}:saturation={sat},fps=30,format=yuv420p"
-        subprocess.run(["ffmpeg","-y","-loglevel","error","-ss",str(ss),"-t",str(dur),"-i",U+f+".mov","-i",f"ov{i}.png","-filter_complex",f"[0:v]{vf}[v];[v][1:v]overlay=0:0[o]","-map","[o]","-an","-c:v","libx264","-preset","medium","-crf","23","-maxrate","9M","-bufsize","18M","-r","30",f"seg{i}.mp4"],check=True)
+        subprocess.run(["ffmpeg","-y","-loglevel","error","-ss",str(ss),"-t",str(dur),"-i",U+f+(".mp4" if os.path.exists(U+f+".mp4") else ".mov"),"-i",f"ov{i}.png","-filter_complex",f"[0:v]{vf}[v];[v][1:v]overlay=0:0[o]","-map","[o]","-an","-c:v","libx264","-preset","medium","-crf","23","-maxrate","9M","-bufsize","18M","-r","30",f"seg{i}.mp4"],check=True)
         parts.append(f"seg{i}.mp4")
     open("list.txt","w").write("".join(f"file '{p}'\n" for p in parts))
     sr=44100; n=int(total*sr); tt_=np.arange(n)/sr; mus=np.zeros(n)
@@ -84,5 +84,9 @@ def main(specf):
     envv=np.convolve(np.abs(vo),np.ones(int(.25*sr))/int(.25*sr),mode="same"); mix=vo+mus*(1-0.55*np.minimum(1,envv/0.05))
     mix=mix/np.max(np.abs(mix))*0.93; sf.write("mix.wav",np.stack([mix,mix],1),sr)
     subprocess.run(["ffmpeg","-y","-loglevel","error","-f","concat","-safe","0","-i","list.txt","-i","mix.wav","-c:v","copy","-c:a","aac","-b:a","160k","-shortest","-movflags","+faststart",sp["out"]],check=True)
+    outro=f"{HERE}/outro.mp4"
+    if sp.get("outro",True) and os.path.exists(outro):
+        os.replace(sp["out"],"body.mp4")
+        subprocess.run(["ffmpeg","-y","-loglevel","error","-i","body.mp4","-i",outro,"-filter_complex","[0:v]setsar=1[v0];[1:v]setsar=1,fade=t=in:st=0:d=0.25:color=0x0E3B3A[v1];[v0][0:a][v1][1:a]concat=n=2:v=1:a=1[v][a]","-map","[v]","-map","[a]","-c:v","libx264","-preset","medium","-crf","23","-maxrate","9M","-bufsize","18M","-r","30","-pix_fmt","yuv420p","-c:a","aac","-b:a","160k","-movflags","+faststart",sp["out"]],check=True)
     print(sp["out"],"total",round(total,2))
 if __name__=="__main__": main(sys.argv[1])
