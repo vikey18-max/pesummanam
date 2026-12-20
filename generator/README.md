@@ -16,3 +16,6 @@ Tamil motivational reels for the Facebook page "Pesum Manam" (பேசும்
 - Tamil: modern script only (Noto Sans Tamil). No old-style letter forms.
 - Videos go in `reels/` and are posted from their raw.githubusercontent.com links.
 - `topics-log.md` lists every topic and scene already used. Do not repeat them.
+
+## Split-screen format (current, since 20 Dec 2026)
+New text-only reels use `split/` ("one situation, two responses"), not the sprout mascot in `make_signs.py`. Read `split/README.md`. The owner's voice-over reels use three other styles (geometric, matchstick, ink figures) and are built separately.
