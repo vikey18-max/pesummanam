@@ -1,0 +1,44 @@
+{
+  "date_ta": "22 டிசம்பர் 2026",
+  "cards": [
+    {
+      "id": "1-odyssey",
+      "style": "poster",
+      "headline": "செவ்வாயை 25 ஆண்டுகள் சுற்றிய ஒடிஸியின் கடைசிப் படங்கள்",
+      "highlight": "ஒடிஸியின்",
+      "photo": "photos/odyssey-crater.jpg",
+      "credit": "படம்: NASA/JPL-Caltech/ASU"
+    },
+    {
+      "id": "2-excite",
+      "style": "poster",
+      "headline": "அண்டார்டிகா வானில் பறக்கும் நாசாவின் பலூன் தொலைநோக்கி எக்ஸைட்",
+      "highlight": "எக்ஸைட்",
+      "photo": "photos/excite.jpg",
+      "credit": "படம்: NASA/Kyle Helson"
+    },
+    {
+      "id": "3-superheavy",
+      "style": "poster",
+      "headline": "ஏவுதளம் நோக்கி நகரும் ஸ்பேஸ்எக்ஸின் சூப்பர் ஹெவி பூஸ்டர்",
+      "highlight": "சூப்பர் ஹெவி",
+      "photo": "photos/superheavy.jpg",
+      "credit": "படம்: NASA/John Kraus",
+      "photo_height": 855
+    }
+  ],
+  "reel": {
+    "art": "stars",
+    "seconds_per_scene": 5,
+    "scenes": [
+      "செவ்வாயிலிருந்து ஒரு கடைசிப் பார்வை!",
+      "நாசாவின் மார்ஸ் ஒடிஸி விண்கலம் அனுப்பிய இறுதிப் படங்கள்",
+      "25 ஆண்டுகள் செவ்வாய்க் கோளைச் சுற்றி ஆய்வு செய்தது",
+      "பள்ளத்தின் உள்ளே வெண்மையாகத் தெரிவது மணல் மேடுகள்",
+      "எரிபொருள் கிட்டத்தட்ட தீர்ந்ததால் 2026 டிசம்பர் 7 அன்று பணி நிறைவடைந்தது",
+      "தினமும் விண்வெளி செய்திகள் தமிழில் — பின்தொடருங்கள்"
+    ],
+    "photo": "photos/odyssey-crater.jpg",
+    "credit": "படம்: NASA/JPL-Caltech/ASU"
+  }
+}
