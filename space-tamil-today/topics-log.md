@@ -23,3 +23,7 @@
 | 2026-12-21 | card 13:00 | Dragonfly: DraGNS spectrometer integrated (late Nov); launch Jul 2028 (artist's concept image) | NASA |
 | 2026-12-21 | card 19:30 | ISS Expedition 75 festive holiday portrait (photo Dec 14) | NASA |
 | 2026-12-21 | reel 20:30 | Hubble: Northern Coalsack dark nebula | NASA |
+| 2026-12-22 | card 07:30 | Mars Odyssey's final images of Mars (taken before Nov 6 safe mode; mission ended Dec 7; NASA article Dec 21) | NASA/JPL |
+| 2026-12-22 | card 13:00 | EXCITE balloon telescope launched from Antarctica (Dec 19 NZDT), first flight of the 2026-27 season (photo Dec 1) | NASA |
+| 2026-12-22 | card 19:30 | SpaceX Super Heavy Booster 24 moved to LC-39A at Kennedy (photo Dec 17) | NASA |
+| 2026-12-22 | reel 20:30 | Mars Odyssey's final images of Mars | NASA/JPL |
