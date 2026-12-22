@@ -14,6 +14,9 @@
 | 2026-12-22 07:00 | self-development (split-screen) | அலாரம் அடிக்கும்போது | bed, bedside table, alarm clock, floating Z's, rising sun, green tick on clock |
 | 2026-12-22 13:00 | thinking pattern (split-screen) | போட்ட திட்டம் தவறும்போது | plan board with route and flag, red crosses, personal rain cloud, magnifying glass, pencil, green detour |
 | 2026-12-22 20:00 | emotional (split-screen) | வாக்குவாதத்திற்குப் பிறகு | door, argument burst, brick wall, breath puffs, knock marks, second person in open doorway |
+| 2026-12-23 07:00 | self-development (split-screen) | உடற்பயிற்சி நேரம் வரும்போது | sofa, running shoes, energy battery, cobweb, speed lines |
+| 2026-12-23 13:00 | thinking pattern (split-screen) | பாராட்டு கிடைக்கும்போது | trophy cup, praise bubble with stars, dice, fallen grey cup, trail of green ticks, heart |
+| 2026-12-23 20:00 | emotional (split-screen) | மனம் கனக்கும்போது | heart stone on a rope, bench, crossed-out speech bubble, friend, talking bubble, balloon |
 | reserved for voice-over (script 01) | self-development | தள்ளிப்போடுவதை நிறுத்த 4 வழிகள் | not built yet |
 | reserved for voice-over (script 02) | psychology facts | நினைவாற்றல் பற்றிய 4 உண்மைகள் | not built yet |
 | reserved for voice-over (script 03) | emotional | தனிமையாக உணரும்போது 4 வரிகள் | not built yet |
