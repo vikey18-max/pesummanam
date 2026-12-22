@@ -27,3 +27,7 @@
 | 2026-12-22 | card 13:00 | EXCITE balloon telescope launched from Antarctica (Dec 19 NZDT), first flight of the 2026-27 season (photo Dec 1) | NASA |
 | 2026-12-22 | card 19:30 | SpaceX Super Heavy Booster 24 moved to LC-39A at Kennedy (photo Dec 17) | NASA |
 | 2026-12-22 | reel 20:30 | Mars Odyssey's final images of Mars | NASA/JPL |
+| 2026-12-23 | card 07:30 | ISS cooling Loop B shut down Dec 21; spacewalks from Dec 24 to replace pump module (ISS photo from Nov 8, 2021) | NASA |
+| 2026-12-23 | card 13:00 | Roman Space Telescope image of the Large Magellanic Cloud (released Dec 2026; NASA image article Dec 22) | NASA |
+| 2026-12-23 | card 19:30 | NASA 2026 year in review (Dec 22): Artemis II distance record; Earthset photo of Apr 6, 2026 | NASA |
+| 2026-12-23 | reel 20:30 | ISS cooling Loop B shut down; Dec 24 spacewalk | NASA |
