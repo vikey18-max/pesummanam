@@ -31,3 +31,7 @@
 | 2026-12-23 | card 13:00 | Roman Space Telescope image of the Large Magellanic Cloud (released Dec 2026; NASA image article Dec 22) | NASA |
 | 2026-12-23 | card 19:30 | NASA 2026 year in review (Dec 22): Artemis II distance record; Earthset photo of Apr 6, 2026 | NASA |
 | 2026-12-23 | reel 20:30 | ISS cooling Loop B shut down; Dec 24 spacewalk | NASA |
+| 2026-12-24 | card 07:30 | Curiosity becomes longest-operating Mars surface mission (sol 5,112 on Dec 23); new selfie (taken Dec 11 and 17) | NASA/JPL |
+| 2026-12-24 | card 13:00 | Artemis III SLS short stack: rollout to Pad 39B targeted no earlier than Dec 28, tanking test Jan 6 (photo Dec 23) | NASA |
+| 2026-12-24 | card 19:30 | MoonFall lunar drones taking shape at JPL (NASA article Dec 23; artist's concept image) | NASA/JPL |
+| 2026-12-24 | reel 20:30 | Curiosity becomes longest-operating Mars surface mission | NASA/JPL |
