@@ -1,0 +1,43 @@
+{
+  "date_ta": "24 டிசம்பர் 2026",
+  "cards": [
+    {
+      "id": "1-curiosity-record",
+      "style": "poster",
+      "headline": "செவ்வாயில் புதிய சாதனை படைத்த கியூரியாசிட்டி ரோவர்",
+      "highlight": "கியூரியாசிட்டி",
+      "photo": "photos/curiosity-sq.jpg",
+      "credit": "படம்: NASA/JPL-Caltech/MSSS"
+    },
+    {
+      "id": "2-artemis3-rollout",
+      "style": "poster",
+      "headline": "ஏவுதளம் நோக்கிப் புறப்படத் தயாராகும் ஆர்ட்டெமிஸ் III ராக்கெட்",
+      "highlight": "ஆர்ட்டெமிஸ் III",
+      "photo": "photos/artemis3-sq.jpg",
+      "credit": "படம்: NASA/Cory S Huston"
+    },
+    {
+      "id": "3-moonfall-drones",
+      "style": "poster",
+      "headline": "நிலவில் தாவிப் பறக்கத் தயாராகும் நாசாவின் மூன்ஃபால் ட்ரோன்கள்",
+      "highlight": "மூன்ஃபால்",
+      "photo": "photos/moonfall-sq.jpg",
+      "credit": "ஓவியரின் கற்பனைப் படம்: NASA/JPL-Caltech"
+    }
+  ],
+  "reel": {
+    "art": "stars",
+    "seconds_per_scene": 5,
+    "scenes": [
+      "செவ்வாயில் புதிய சாதனை!",
+      "நாசாவின் கியூரியாசிட்டி ரோவர்: செவ்வாயில் 5,112 நாட்கள்",
+      "செவ்வாயின் தரையில் மிக நீண்ட காலம் இயங்கிய திட்டம் இதுவே",
+      "சாதனையைக் கொண்டாட ஒரு செல்ஃபி — 5 ஆண்டுகளுக்குப் பிறகு",
+      "இதற்காக ரோவரின் இயந்திரக் கை 57 படங்களை எடுத்தது",
+      "தினமும் விண்வெளி செய்திகள் தமிழில் — பின்தொடருங்கள்"
+    ],
+    "photo": "photos/curiosity-tall.jpg",
+    "credit": "படம்: NASA/JPL-Caltech/MSSS"
+  }
+}
