@@ -36,3 +36,7 @@
 | 2026-12-24 | card 19:30 | MoonFall lunar drones taking shape at JPL (NASA article Dec 23; artist's concept image) | NASA/JPL |
 | 2026-12-24 | reel 20:30 | Curiosity becomes longest-operating Mars surface mission | NASA/JPL |
 | 2026-12-24 | extra reel | Explainer: light, the null path and zero proper time (relativity), made from the owner's text | owner text |
+| 2026-12-25 | card 07:30 | Webb's fifth launch anniversary (launched Dec 25, 2021); Webb Carina Nebula image released Dec 3, 2026 | NASA |
+| 2026-12-25 | card 13:00 | ISS: first pump-module spacewalk on Dec 24 by Menon and Kutryk, 6 h 20 min; more spacewalks needed | NASA |
+| 2026-12-25 | card 19:30 | LOXSAT cryogenic demo launched Dec 23 on Rocket Lab Electron (Rocket Lab photo of Aug 12, published by NASA) | NASA |
+| 2026-12-25 | reel 20:30 | ISS: first pump-module spacewalk on Dec 24 | NASA |
