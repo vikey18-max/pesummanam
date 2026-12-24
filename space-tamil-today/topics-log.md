@@ -35,3 +35,4 @@
 | 2026-12-24 | card 13:00 | Artemis III SLS short stack: rollout to Pad 39B targeted no earlier than Dec 28, tanking test Jan 6 (photo Dec 23) | NASA |
 | 2026-12-24 | card 19:30 | MoonFall lunar drones taking shape at JPL (NASA article Dec 23; artist's concept image) | NASA/JPL |
 | 2026-12-24 | reel 20:30 | Curiosity becomes longest-operating Mars surface mission | NASA/JPL |
+| 2026-12-24 | extra reel | Explainer: light, the null path and zero proper time (relativity), made from the owner's text | owner text |

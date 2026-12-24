@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ta"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'AK';font-weight:100 800;font-stretch:75% 125%;src:url('../node_modules/@fontsource-variable/anek-tamil/files/anek-tamil-tamil-standard-normal.woff2')}
+@font-face{font-family:'AK';font-weight:100 800;font-stretch:75% 125%;src:url('../node_modules/@fontsource-variable/anek-tamil/files/anek-tamil-latin-standard-normal.woff2');unicode-range:U+0000-00FF,U+2013-2014,U+2018-201D}
+@font-face{font-family:'SG';font-weight:700;src:url('../node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-700-normal.woff2')}
+*{box-sizing:border-box}
+body{margin:0;background:#060A1C}
+#stage{width:1080px;height:1920px;position:relative;overflow:hidden;background:#060A1C;color:#fff;font-family:'AK',sans-serif;font-stretch:80%}
+.sc{position:absolute;inset:0;display:none}
+.vis{position:absolute;left:0;top:300px;width:1080px;height:520px;overflow:visible}
+.txt{position:absolute;left:76px;right:76px;top:1090px;text-align:center;font-weight:700;font-size:56px;line-height:1.42}
+.txt p{margin:0 0 30px}
+.amb{color:#FFB238}
+.pale{color:#D7E6F5}
+.box{position:absolute;top:860px;height:190px;border:3px solid #2A3B7A;border-radius:28px;background:#0B1233;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.box .lab{font-size:34px;white-space:nowrap;font-weight:600;color:#A9C4E6}
+.box .num{white-space:nowrap;font-size:84px;font-weight:800;line-height:1.1}
+.brand{position:absolute;left:0;right:0;top:170px;display:flex;justify-content:center;align-items:center;gap:14px;font-family:'SG';font-weight:700;font-size:40px;letter-spacing:2px;font-stretch:100%}
+svg text{font-family:'AK';font-stretch:80%}
+</style></head><body>
+<div id="stage">
+<svg width="0" height="0" style="position:absolute"><defs>
+<radialGradient id="gStar" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff"/><stop offset=".25" stop-color="#FFE9B0"/><stop offset="1" stop-color="#FFB238" stop-opacity="0"/></radialGradient>
+<radialGradient id="gPh" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff"/><stop offset=".3" stop-color="#BFF1FF"/><stop offset="1" stop-color="#5EC8E5" stop-opacity="0"/></radialGradient>
+<linearGradient id="gTr" x1="0" x2="1"><stop offset="0" stop-color="#5EC8E5" stop-opacity="0"/><stop offset="1" stop-color="#BFF1FF"/></linearGradient>
+<radialGradient id="gE" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#8FDFFF"/><stop offset=".6" stop-color="#2E8FD0"/><stop offset="1" stop-color="#123A6B"/></radialGradient>
+</defs></svg>
+<svg id="stars" width="1080" height="1920" style="position:absolute;left:0;top:0"></svg>
+<div style="position:absolute;left:0;top:0;width:1080px;height:320px;background:linear-gradient(to bottom,#060A1C,rgba(6,10,28,0))"></div>
+<div class="brand">
+<svg width="72" height="52" viewBox="-60 -40 120 80"><defs><radialGradient id="gA" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#FFD27A"/><stop offset=".55" stop-color="#FFA726"/><stop offset="1" stop-color="#C2571A"/></radialGradient></defs>
+<g transform="rotate(-18)" fill="none"><ellipse rx="48" ry="13" stroke="#5EC8E5" stroke-width="3"/></g><circle r="26" fill="url(#gA)"/><g transform="rotate(-18)" fill="none"><path d="M -48 0 A 48 13 0 0 0 48 0" stroke="#5EC8E5" stroke-width="3"/></g></svg>
+<span>SPACE TAMIL <span class="amb">TODAY</span></span></div>
+
+<!-- 0 hook -->
+<div class="sc" id="s0">
+<svg class="vis" viewBox="0 0 1080 520">
+<circle cx="150" cy="130" r="170" fill="url(#gStar)"/>
+<rect id="h_tr" x="150" y="0" width="100" height="10" rx="5" fill="url(#gTr)" transform="rotate(20 150 130)"/>
+<circle id="h_ph" cx="0" cy="0" r="46" fill="url(#gPh)"/>
+</svg>
+<div style="position:absolute;left:0;right:0;top:860px;display:flex;justify-content:center"><div style="background:#FFB238;color:#1A1203;font-weight:700;font-size:40px;padding:6px 34px;border-radius:999px">அறிவியல் விளக்கம்</div></div>
+<div class="txt" style="top:980px;font-size:104px;font-weight:800;font-stretch:75%;line-height:1.26"><p>ஒளியின் பயணத்தில் <span class="amb">நேரம் பூச்சியமா?</span></p>
+<p class="pale" style="font-size:54px;font-weight:600;font-stretch:80%;line-height:1.4">ஐன்ஸ்டைனின் சார்பியல் கோட்பாடு சொல்வது என்ன?</p></div>
+</div>
+
+<!-- 1 speed -->
+<div class="sc" id="s1">
+<svg class="vis" viewBox="0 0 1080 520">
+<circle cx="190" cy="260" r="120" fill="url(#gE)"/>
+<g fill="#3FAE6A" opacity=".9"><ellipse cx="150" cy="225" rx="46" ry="32"/><ellipse cx="235" cy="300" rx="40" ry="28"/><ellipse cx="180" cy="340" rx="30" ry="14"/></g>
+<line id="b_glow" x1="310" y1="260" x2="310" y2="260" stroke="#5EC8E5" stroke-opacity=".35" stroke-width="34" stroke-linecap="round"/>
+<line id="b_core" x1="310" y1="260" x2="310" y2="260" stroke="#EFFFFF" stroke-width="10" stroke-linecap="round"/>
+<circle id="b_ph" cx="310" cy="260" r="40" fill="url(#gPh)"/>
+</svg>
+<div class="box" style="left:140px;right:140px"><div class="lab">ஒரே வினாடியில் ஒளி கடக்கும் தூரம்</div><div class="num amb"><span id="spd" style="font-family:'SG';font-stretch:100%">0</span> கி.மீ.</div></div>
+<div class="txt"><p id="t1a">ஒளியின் வேகம் வினாடிக்கு சுமார் <span class="amb">300,000 கி.மீ.</span></p>
+<p id="t1b" class="pale">ஆனாலும், தொலைதூர நட்சத்திரங்களின் ஒளி நம்மை வந்தடைய பல ஆண்டுகள் ஆகின்றன.</p></div>
+</div>
+
+<!-- 2 hundred years -->
+<div class="sc" id="s2">
+<svg class="vis" viewBox="0 0 1080 520" id="v2"></svg>
+<div class="box" style="left:200px;right:200px"><div class="lab">பூமியின் கணக்கில் கடந்த காலம்</div><div class="num"><span id="yr2" style="font-family:'SG';font-stretch:100%">0</span> ஆண்டுகள்</div></div>
+<div class="txt"><p id="t2a"><span class="amb">100 ஒளியாண்டு</span> தொலைவிலுள்ள ஒரு நட்சத்திரத்தின் ஒளி பூமியை வந்தடைய,</p>
+<p id="t2b" class="pale">நம் பார்வையில் 100 ஆண்டுகள் ஆகும்.</p></div>
+</div>
+
+<!-- 3 null path -->
+<div class="sc" id="s3">
+<svg class="vis" viewBox="0 0 1080 520" id="v3"></svg>
+<div class="box" style="left:60px;width:460px"><div class="lab">பூமியின் கணக்கில்</div><div class="num" style="font-size:64px"><span id="yr3" style="font-family:'SG';font-stretch:100%">0</span> ஆண்டுகள்</div></div>
+<div class="box" id="bx3" style="right:60px;width:460px;border-color:#FFB238"><div class="lab amb">ஒளியின் பாதையில் தன்நேரம்</div><div class="num amb" style="font-family:'SG';font-stretch:100%">0</div></div>
+<div class="txt"><p id="t3a">ஐன்ஸ்டைனின் சார்பியல் கோட்பாட்டின்படி, ஒளி செல்லும் பாதை <span class="amb">‘பூச்சியப் பாதை’</span> (null path).</p>
+<p id="t3b" class="pale">அந்தப் பாதையில் கணக்கிடப்படும் தன்நேரம் (proper time) <span class="amb">பூச்சியம்!</span></p></div>
+</div>
+
+<!-- 4 caveat -->
+<div class="sc" id="s4">
+<svg class="vis" viewBox="0 0 1080 520">
+<line x1="60" y1="260" x2="1020" y2="260" stroke="#2A3B7A" stroke-width="4" stroke-dasharray="6 16"/>
+<rect id="fr" x="360" y="120" width="360" height="280" rx="24" fill="#0B1233" fill-opacity=".7" stroke="#A9C4E6" stroke-width="5" stroke-dasharray="18 14"/>
+<text id="frt" x="540" y="455" text-anchor="middle" font-size="44" font-weight="700" fill="#A9C4E6">ஓய்வுச் சட்டகம் (rest frame)</text>
+<rect id="c_tr" x="0" y="254" width="240" height="12" rx="6" fill="url(#gTr)"/>
+<circle id="c_ph" cx="0" cy="260" r="48" fill="url(#gPh)"/>
+<g id="xx" stroke="#FF5A4E" stroke-width="16" stroke-linecap="round" fill="none"><path id="x1" d="M 400 150 L 680 370"/><path id="x2" d="M 680 150 L 400 370"/></g>
+</svg>
+<div style="position:absolute;left:0;right:0;top:880px;display:flex;justify-content:center"><div style="border:3px solid #FF5A4E;color:#FFB3AD;font-weight:700;font-size:44px;padding:8px 36px;border-radius:999px">ஒரு முக்கியமான விடயம்</div></div>
+<div class="txt"><p id="t4a">‘ஒளித்துகளின் பார்வையில் நேரம் நின்றுவிடுகிறது’ என்று சொல்ல முடியாது.</p>
+<p id="t4b" class="pale">ஏனெனில், ஒளித்துகளுக்கு (photon) <span class="amb">ஓய்வுச் சட்டகம் என்பதே கிடையாது.</span></p></div>
+</div>
+
+<!-- 5 close -->
+<div class="sc" id="s5">
+<svg class="vis" viewBox="0 0 1080 520">
+<g transform="translate(540 270)"><g id="ring" transform="rotate(-18)" fill="none"><ellipse rx="330" ry="88" stroke="#5EC8E5" stroke-width="18"/></g><circle r="176" fill="url(#gA)"/><g transform="rotate(-18)" fill="none"><path d="M -330 0 A 330 88 0 0 0 330 0" stroke="#5EC8E5" stroke-width="18"/></g></g>
+<circle id="e_ph" cx="0" cy="0" r="34" fill="url(#gPh)"/>
+</svg>
+<div class="txt" style="top:900px"><p id="t5a">ஒளியின் வேகத்தில் <span class="amb">காலமும் வெளியும்</span> எவ்வளவு வித்தியாசமாக நடந்துகொள்கின்றன என்பதற்கு இது ஒரு வியப்பான சான்று.</p>
+<p id="t5b" class="amb" style="margin-top:60px;font-size:60px;font-weight:800">தினமும் விண்வெளி செய்திகள் தமிழில் — பின்தொடருங்கள்</p></div>
+</div>
+</div>
+<script>
+const DUR=[4.5,8.5,8,9.5,9,6.5];
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease=x=>{x=cl(x);return 1-Math.pow(1-x,3)};
+const fade=(id,u,t0,d=0.45)=>{$(id).style.opacity=cl((u-t0)/d)};
+// stars
+(function(){let s=12345;const r=()=>(s=(s*16807)%2147483647)/2147483647;let o='';
+for(let i=0;i<150;i++){const c=i%9==0?'#5EC8E5':'#fff';o+=`<circle cx="${(r()*1080).toFixed(0)}" cy="${(r()*1920).toFixed(0)}" r="${(1.2+r()*2.6).toFixed(1)}" fill="${c}" opacity="${(0.35+r()*0.55).toFixed(2)}"/>`}
+$('stars').innerHTML=o})();
+// journey graphic for scenes 2 and 3
+function journey(k){return `
+<circle cx="150" cy="230" r="115" fill="url(#gStar)"/>
+<circle cx="930" cy="230" r="72" fill="url(#gE)"/>
+<g fill="#3FAE6A" opacity=".9"><ellipse cx="906" cy="210" rx="26" ry="18"/><ellipse cx="955" cy="255" rx="22" ry="15"/></g>
+<line x1="235" y1="230" x2="850" y2="230" stroke="#2A3B7A" stroke-width="4" stroke-dasharray="6 16"/>
+<line id="j_gl${k}" x1="235" y1="230" x2="235" y2="230" stroke="#5EC8E5" stroke-opacity=".35" stroke-width="26" stroke-linecap="round"/>
+<line id="j_co${k}" x1="235" y1="230" x2="235" y2="230" stroke="#EFFFFF" stroke-width="8" stroke-linecap="round"/>
+<circle id="j_ph${k}" cx="235" cy="230" r="38" fill="url(#gPh)"/>
+<text x="150" y="395" text-anchor="middle" font-size="42" font-weight="700" fill="#D7E6F5">நட்சத்திரம்</text>
+<text x="930" y="395" text-anchor="middle" font-size="42" font-weight="700" fill="#D7E6F5">பூமி</text>
+<path d="M 235 415 L 235 440 L 850 440 L 850 415" fill="none" stroke="#FFB238" stroke-width="4"/>
+<text x="542" y="500" text-anchor="middle" font-size="44" font-weight="700" fill="#FFB238">100 ஒளியாண்டுகள்</text>`}
+$('v2').innerHTML=journey(2);$('v3').innerHTML=journey(3);
+function setJourney(k,p){const x=235+(850-235)*p;for(const n of ['j_gl','j_co'])$(n+k).setAttribute('x2',x);$('j_ph'+k).setAttribute('cx',x)}
+const LEN=331;for(const n of ['x1','x2']){$(n).style.strokeDasharray=LEN}
+window.TOTAL=DUR.reduce((a,b)=>a+b,0);
+window.render=function(t){
+  let i=0,st=0;while(i<DUR.length-1&&t>=st+DUR[i]){st+=DUR[i];i++}
+  const u=t-st;
+  for(let k=0;k<DUR.length;k++){const e=$('s'+k);e.style.display=k==i?'block':'none';e.style.opacity=(k==i&&k>0)?cl(u/0.35):1}
+  $('stars').style.transform=`translateY(${(-t*3).toFixed(2)}px)`;
+  if(i==0){const p=0.18+0.82*cl(u/DUR[0]);const x=150+760*p,y=130+276*p;$('h_ph').setAttribute('cx',x);$('h_ph').setAttribute('cy',y);$('h_tr').setAttribute('width',Math.hypot(x-150,y-130));$('h_tr').setAttribute('y',125)}
+  if(i==1){const p=ease(u/1.6),x=310+700*p;for(const n of ['b_glow','b_core'])$(n).setAttribute('x2',x);$('b_ph').setAttribute('cx',x);$('spd').textContent=Math.round(300000*p).toLocaleString('en-US');fade('t1a',u,0.2);fade('t1b',u,4.0)}
+  if(i==2){const p=cl((u-0.6)/5.2);setJourney(2,p);$('yr2').textContent=Math.round(100*p);fade('t2a',u,0.2);fade('t2b',u,3.2)}
+  if(i==3){const p=cl((u-0.4)/4.6);setJourney(3,p);$('yr3').textContent=Math.round(100*p);fade('t3a',u,0.2);fade('t3b',u,4.8);
+    const g=0.5+0.5*Math.sin(u*4);$('bx3').style.boxShadow=`0 0 ${(18+26*g).toFixed(0)}px rgba(255,178,56,${(0.25+0.35*g).toFixed(2)})`}
+  if(i==4){const x=-60+1200*cl(u/DUR[4]);$('c_ph').setAttribute('cx',x);$('c_tr').setAttribute('x',x-240);
+    const q1=cl((u-2.2)/0.45),q2=cl((u-2.65)/0.45);$('x1').style.strokeDashoffset=LEN*(1-q1);$('x2').style.strokeDashoffset=LEN*(1-q2);
+    $('xx').style.opacity=q1>0?1:0;fade('t4a',u,0.2);fade('t4b',u,4.4)}
+  if(i==5){const a=u*1.1-2.2;$('e_ph').setAttribute('cx',540+330*Math.cos(a)*Math.cos(-0.314)-88*Math.sin(a)*Math.sin(-0.314));$('e_ph').setAttribute('cy',270+330*Math.cos(a)*Math.sin(-0.314)+88*Math.sin(a)*Math.cos(-0.314));fade('t5a',u,0.2);fade('t5b',u,3.2)}
+};
+window.render(0);
+</script></body></html>
