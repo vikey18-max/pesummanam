@@ -1,0 +1,44 @@
+{
+  "date_ta": "25 டிசம்பர் 2026",
+  "cards": [
+    {
+      "id": "1-webb-5years",
+      "style": "poster",
+      "headline": "விண்ணில் ஐந்தாண்டு நிறைவு செய்த ஜேம்ஸ் வெப் தொலைநோக்கி",
+      "highlight": "ஜேம்ஸ் வெப்",
+      "photo": "photos/webb-sq.jpg",
+      "credit": "படம்: ESA/Webb, NASA & CSA, M. Reiter"
+    },
+    {
+      "id": "2-spacewalk",
+      "style": "poster",
+      "headline": "கிறிஸ்துமஸ் முன்தினம் விண்வெளியில் நடந்த நாசா வீரர் அனில் மேனன்",
+      "highlight": "அனில் மேனன்",
+      "photo": "photos/menon-sq.jpg",
+      "credit": "படம்: NASA+"
+    },
+    {
+      "id": "3-loxsat",
+      "style": "poster",
+      "headline": "திரவ ஆக்சிஜன் சோதனைக்காக விண்ணில் பாய்ந்த லாக்ஸ்சாட்",
+      "highlight": "லாக்ஸ்சாட்",
+      "photo": "photos/loxsat-sq.jpg",
+      "credit": "படம்: Rocket Lab (NASA வெளியீடு)",
+      "headline_size": 72
+    }
+  ],
+  "reel": {
+    "art": "stars",
+    "seconds_per_scene": 5,
+    "scenes": [
+      "கிறிஸ்துமஸ் முன்தின விண்வெளி நடை!",
+      "நாசாவின் அனில் மேனன், கனடாவின் ஜோஷுவா குட்ரிக்",
+      "6 மணி 20 நிமிடம் நிலையத்துக்கு வெளியே பணி",
+      "பழுதான பம்பின் 4 குழாய் இணைப்புகளில் 2 நீக்கப்பட்டன",
+      "பணியை முடிக்க மேலும் விண்வெளி நடைகள் தேவை",
+      "தினமும் விண்வெளி செய்திகள் தமிழில் — பின்தொடருங்கள்"
+    ],
+    "photo": "photos/menon-tall.jpg",
+    "credit": "படம்: NASA+"
+  }
+}
