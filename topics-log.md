@@ -23,6 +23,9 @@
 | 2026-12-25 07:00 | self-development (split-screen) | புதிய வாய்ப்பு வரும்போது | tall ladder, glowing star, fear bubble with snapped ladder, tick bubble, green rungs |
 | 2026-12-25 13:00 | thinking pattern (split-screen) | சிறு தவறு நடக்கும்போது | table, teapot, stool, falling cup and spill, bubble of many fallen cups, moon trail, wiping cloth, steaming cup |
 | 2026-12-25 20:00 | emotional (split-screen) | நம்பியது நடக்காதபோது | flower pot with wilting plant, hope bubble with flower, shattering bubble, cracked heart, falling petals, watering can, blooming flower |
+| 2026-12-26 07:00 | self-development (split-screen) | உதவி தேவைப்படும்போது | heavy crate with weight badge, goal flag, sweat drops, strain marks, tired swirl, help bubble with raised hand, friend, glide lines, green tick |
+| 2026-12-26 13:00 | thinking pattern (split-screen) | பதில் வரத் தாமதமாகும்போது | chat window with waiting clock, phone, angry-face thought cloud, worry waves, reason bubbles (briefcase, cooking pot, bus), book, reply bubble with heart |
+| 2026-12-26 20:00 | emotional (split-screen) | மன்னிப்புக் கேட்க வேண்டியபோது | fraying thread between two people, thorny-twig speech bubble, snapped thread ends, red gap arrow, leafy twig, flower, green bow, hearts |
 | reserved for voice-over (script 01) | self-development | தள்ளிப்போடுவதை நிறுத்த 4 வழிகள் | not built yet |
 | reserved for voice-over (script 02) | psychology facts | நினைவாற்றல் பற்றிய 4 உண்மைகள் | not built yet |
 | reserved for voice-over (script 03) | emotional | தனிமையாக உணரும்போது 4 வரிகள் | not built yet |
