@@ -1,0 +1,117 @@
+{
+ "out": "Lanka-Unseen-Adisham-reel.mp4",
+ "music": "a",
+ "eq": [
+  1.04,
+  1.08
+ ],
+ "lines": [
+  "A forest path in Haputale leads to something you don't expect in Sri Lanka.",
+  "An English country house.",
+  "Adisham Bungalow was finished in 1931 by Sir Thomas Villiers, and named after the village in Kent where he was born.",
+  "Today it's a quiet Benedictine monastery, with gardens you can walk through.",
+  "It opens on weekends and public holidays, so check before you go.",
+  "Visit Sri Lanka. Some of its best stories are hidden in the hills."
+ ],
+ "segs": [
+  [
+   0,
+   "IMG_1284_4",
+   0.5,
+   0.5,
+   null,
+   "A forest path in Haputale",
+   "ADISHAM BUNGALOW · HAPUTALE"
+  ],
+  [
+   0,
+   "IMG_1285_4",
+   0.5,
+   0.5,
+   null,
+   "leads to something you don't expect in Sri Lanka.",
+   null
+  ],
+  [
+   1,
+   "IMG_1297_4",
+   0.2,
+   1,
+   null,
+   "An English country house.",
+   null
+  ],
+  [
+   2,
+   "IMG_1297_4",
+   2.6,
+   0.36,
+   null,
+   "Adisham Bungalow, finished in 1931 by Sir Thomas Villiers.",
+   null
+  ],
+  [
+   2,
+   "IMG_1311_4",
+   0.3,
+   0.32,
+   null,
+   "Adisham Bungalow, finished in 1931 by Sir Thomas Villiers.",
+   null
+  ],
+  [
+   2,
+   "IMG_1312_4",
+   0.2,
+   0.32,
+   null,
+   "Named after the village in Kent where he was born.",
+   null
+  ],
+  [
+   3,
+   "IMG_1287_4",
+   6.5,
+   0.5,
+   null,
+   "Today it's a quiet Benedictine monastery,",
+   null
+  ],
+  [
+   3,
+   "IMG_1289_4",
+   0.2,
+   0.5,
+   null,
+   "with gardens you can walk through.",
+   null
+  ],
+  [
+   4,
+   "IMG_1288_4",
+   0.3,
+   0.5,
+   null,
+   "Open on weekends and public holidays.",
+   "TIP · CHECK BEFORE YOU GO"
+  ],
+  [
+   4,
+   "IMG_1299_4",
+   4.5,
+   0.5,
+   null,
+   "Open on weekends and public holidays.",
+   "TIP · CHECK BEFORE YOU GO"
+  ],
+  [
+   5,
+   "IMG_1312_4",
+   3.3,
+   1,
+   null,
+   "Visit Sri Lanka. Some of its best stories are hidden in the hills.",
+   null
+  ]
+ ]
+}

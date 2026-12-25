@@ -7,8 +7,8 @@ from kokoro_onnx import Kokoro
 HERE=os.path.dirname(os.path.abspath(__file__)); U="/mnt/user-data/uploads/"; W,H=1080,1920
 CREAM=(246,241,228,255); GOLD=(242,169,59,255)
 # place names: what the voice would say by default -> phonemes checked with the owner's Tamil spelling
-SAY={"ˈaɪdɐlɡˌaʃɪnə":"ˈɪdɐlɡɐʃˌɪnə","hˈapjuːtˌeɪl":"hˈʌpʊtɐlˌaɪ","jˈuːdɐwəɹˌɪjə":"ˈʊdɐvˌeɪɹɪjə","wˌɛlɪmˈɑːdə":"vˈɛlɪmɐdə"}
-NAMES={"Idalgashinna":"ˈɪdɐlɡɐʃˌɪnə","Haputale":"hˈʌpʊtɐlˌaɪ","Udaweriya":"ˈʊdɐvˌeɪɹɪjə","Welimada":"vˈɛlɪmɐdə"}
+SAY={"ˈaɪdɐlɡˌaʃɪnə":"ˈɪdɐlɡɐʃˌɪnə","hˈapjuːtˌeɪl":"hˈʌpʊtɐlˌaɪ","jˈuːdɐwəɹˌɪjə":"ˈʊdɐvˌeɪɹɪjə","wˌɛlɪmˈɑːdə":"vˈɛlɪmɐdə","ɹavˈɑːnə":"ɹˈɑːvɐnə"}
+NAMES={"Idalgashinna":"ˈɪdɐlɡɐʃˌɪnə","Haputale":"hˈʌpʊtɐlˌaɪ","Udaweriya":"ˈʊdɐvˌeɪɹɪjə","Welimada":"vˈɛlɪmɐdə","Ravana":"ɹˈɑːvɐnə"}
 def font(w,s): return ImageFont.truetype(f"{HERE}/outfit-{w}.ttf",s)
 emb=Image.open(f"{HERE}/emblem.png").convert("RGBA")
 def grad(img,y0,y1,a1,top=False):
@@ -23,12 +23,13 @@ def wrap(d,text,f,maxw):
         if d.textlength(t,font=f)<=maxw: cur=t
         else: out.append(cur); cur=w
     out.append(cur); return out
-def overlay(name,caption,kicker=None,end_sub=None):
+def overlay(name,caption,kicker=None,end_sub=None,brand=True):
     img=Image.new("RGBA",(W,H),(0,0,0,0)); d=ImageDraw.Draw(img)
     grad(img,0,360,215,top=True); grad(img,1100,H,200)
-    img.alpha_composite(emb.resize((108,60),Image.LANCZOS),(64,150))
-    d.text((190,180),"LANKA",font=font(700,34),fill=CREAM,anchor="lm")
-    d.text((190+d.textlength("LANKA ",font=font(700,34))+6,180),"UNSEEN",font=font(400,34),fill=GOLD,anchor="lm")
+    if brand:
+        img.alpha_composite(emb.resize((108,60),Image.LANCZOS),(64,150))
+        d.text((190,180),"LANKA",font=font(700,34),fill=CREAM,anchor="lm")
+        d.text((190+d.textlength("LANKA ",font=font(700,34))+6,180),"UNSEEN",font=font(400,34),fill=GOLD,anchor="lm")
     y=1210
     if kicker:
         f=font(700,30); tw=d.textlength(kicker,font=f)+44
@@ -55,9 +56,9 @@ def main(specf):
     c,sat=sp.get("eq",[1.06,1.12]); S=sp["segs"]; total=0; parts=[]
     for i,(li,f,ss,share,crop,cap,kick) in enumerate(S):
         dur=round(ld[li]*share*30)/30; total+=dur
-        overlay(f"ov{i}.png",cap,kick,end_sub=sp.get("end_sub","Follow Lanka Unseen for more") if i==len(S)-1 else None)
-        vf=(crop.replace("{D}",str(dur))+"," if crop else "")+f"scale=1080:1920:flags=bicubic,eq=contrast={c}:saturation={sat},fps=30,format=yuv420p"
-        subprocess.run(["ffmpeg","-y","-loglevel","error","-ss",str(ss),"-t",str(dur),"-i",U+f+(".mp4" if os.path.exists(U+f+".mp4") else ".mov"),"-i",f"ov{i}.png","-filter_complex",f"[0:v]{vf}[v];[v][1:v]overlay=0:0[o]","-map","[o]","-an","-c:v","libx264","-preset","medium","-crf","23","-maxrate","9M","-bufsize","18M","-r","30",f"seg{i}.mp4"],check=True)
+        overlay(f"ov{i}.png",cap,kick,end_sub=(sp.get("end_sub","Follow Lanka Unseen for more") if sp.get("brand",True) else sp.get("end_sub")) if i==len(S)-1 else None,brand=sp.get("brand",True))
+        vf=(crop.replace("{D}",str(dur))+"," if crop else "")+f"scale=1080:1920:flags=lanczos,"+sp.get("post","")+f"eq=contrast={c}:saturation={sat},fps=30,format=yuv420p"
+        subprocess.run(["ffmpeg","-y","-loglevel","error","-ss",str(ss),"-t",str(dur),"-i",(f if os.path.isabs(f) else U+f+(".mp4" if os.path.exists(U+f+".mp4") else ".mov")),"-i",f"ov{i}.png","-filter_complex",f"[0:v]{vf}[v];[v][1:v]overlay=0:0[o]","-map","[o]","-an","-c:v","libx264","-preset","medium","-crf","23","-maxrate","9M","-bufsize","18M","-r","30",f"seg{i}.mp4"],check=True)
         parts.append(f"seg{i}.mp4")
     open("list.txt","w").write("".join(f"file '{p}'\n" for p in parts))
     sr=44100; n=int(total*sr); tt_=np.arange(n)/sr; mus=np.zeros(n)
@@ -65,7 +66,7 @@ def main(specf):
           "b":[(220.0,261.63,329.63),(174.61,220.0,261.63),(261.63,329.63,392.0),(196.0,246.94,293.66)],
           "c":[(174.61,220.0,261.63),(261.63,329.63,392.0),(196.0,246.94,293.66),(220.0,261.63,329.63)],
           "d":[(293.66,349.23,440.0),(233.08,293.66,349.23),(174.61,220.0,261.63),(261.63,329.63,392.0)]}[sp.get("music","a")]
-    chords=prog*2; cl=total/len(chords)
+    chords=prog*max(2,round(total/11)); cl=total/len(chords)
     for ci,ch in enumerate(chords):
         a=int(ci*cl*sr); b=min(n,int((ci+1)*cl*sr)+int(.5*sr)); tt=np.arange(b-a)/sr
         env=np.minimum(1,tt/0.9)*np.minimum(1,(tt[-1]-tt)/0.5)
@@ -85,7 +86,7 @@ def main(specf):
     mix=mix/np.max(np.abs(mix))*0.93; sf.write("mix.wav",np.stack([mix,mix],1),sr)
     subprocess.run(["ffmpeg","-y","-loglevel","error","-f","concat","-safe","0","-i","list.txt","-i","mix.wav","-c:v","copy","-c:a","aac","-b:a","160k","-shortest","-movflags","+faststart",sp["out"]],check=True)
     outro=f"{HERE}/outro.mp4"
-    if sp.get("outro",True) and os.path.exists(outro):
+    if sp.get("outro",sp.get("brand",True)) and os.path.exists(outro):
         os.replace(sp["out"],"body.mp4")
         subprocess.run(["ffmpeg","-y","-loglevel","error","-i","body.mp4","-i",outro,"-filter_complex","[0:v]setsar=1[v0];[1:v]setsar=1,fade=t=in:st=0:d=0.25:color=0x0E3B3A[v1];[v0][0:a][v1][1:a]concat=n=2:v=1:a=1[v][a]","-map","[v]","-map","[a]","-c:v","libx264","-preset","medium","-crf","23","-maxrate","9M","-bufsize","18M","-r","30","-pix_fmt","yuv420p","-c:a","aac","-b:a","160k","-movflags","+faststart",sp["out"]],check=True)
     print(sp["out"],"total",round(total,2))

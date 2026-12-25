@@ -1,0 +1,203 @@
+{
+ "out": "Adisham-Bungalow-long.mp4",
+ "brand": false,
+ "music": "c",
+ "eq": [
+  1.04,
+  1.08
+ ],
+ "lines": [
+  "In the misty hills above Haputale, a forest path leads to something you don't expect in Sri Lanka.",
+  "An English country house.",
+  "This is Adisham Bungalow. It was built between 1927 and 1931 by Sir Thomas Villiers, an English planter who made his life in Ceylon.",
+  "He named it after Adisham, the village in Kent where he was born, and styled it on Leeds Castle.",
+  "Grey stone walls. Tall chimneys. A wide green lawn. For a moment, you could be in the English countryside.",
+  "Then you look up, and see the forest and the mountains of Sri Lanka all around you.",
+  "Today, Adisham is a Benedictine monastery. The monks keep the house and its gardens in quiet order.",
+  "Visitors can walk the gardens, and step into the old sitting room and library.",
+  "It opens on weekends and public holidays, so check before you go.",
+  "Come early, walk slowly, and take in the silence."
+ ],
+ "segs": [
+  [
+   0,
+   "IMG_1284_4",
+   0.5,
+   0.5,
+   null,
+   "In the misty hills above Haputale,",
+   "ADISHAM BUNGALOW · HAPUTALE"
+  ],
+  [
+   0,
+   "IMG_1285_4",
+   0.5,
+   0.5,
+   null,
+   "a forest path leads to something you don't expect in Sri Lanka.",
+   null
+  ],
+  [
+   1,
+   "IMG_1297_4",
+   0.2,
+   1,
+   null,
+   "An English country house.",
+   null
+  ],
+  [
+   2,
+   "IMG_1297_4",
+   2.6,
+   0.34,
+   null,
+   "This is Adisham Bungalow.",
+   null
+  ],
+  [
+   2,
+   "IMG_1311_4",
+   0.3,
+   0.33,
+   null,
+   "Built between 1927 and 1931 by Sir Thomas Villiers,",
+   null
+  ],
+  [
+   2,
+   "IMG_1312_4",
+   0.2,
+   0.33,
+   null,
+   "an English planter who made his life in Ceylon.",
+   null
+  ],
+  [
+   3,
+   "IMG_1312_4",
+   3.5,
+   0.4,
+   null,
+   "Named after Adisham, the village in Kent where he was born,",
+   null
+  ],
+  [
+   3,
+   "IMG_1311_4",
+   3.8,
+   0.6,
+   null,
+   "and styled on Leeds Castle.",
+   null
+  ],
+  [
+   4,
+   "IMG_1297_4",
+   0.3,
+   0.34,
+   "crop=1620:2880:270:420",
+   "Grey stone walls. Tall chimneys.",
+   null
+  ],
+  [
+   4,
+   "IMG_1312_4",
+   0.4,
+   0.3,
+   "crop=1620:2880:270:420",
+   "A wide green lawn.",
+   null
+  ],
+  [
+   4,
+   "IMG_1311_4",
+   0.5,
+   0.36,
+   "crop=1620:2880:270:420",
+   "For a moment, you could be in the English countryside.",
+   null
+  ],
+  [
+   5,
+   "IMG_1299_4",
+   0.5,
+   0.5,
+   null,
+   "Then you look up,",
+   null
+  ],
+  [
+   5,
+   "IMG_1299_4",
+   4.6,
+   0.5,
+   null,
+   "and see the forest and mountains of Sri Lanka.",
+   null
+  ],
+  [
+   6,
+   "IMG_1287_4",
+   0.3,
+   0.5,
+   null,
+   "Today, Adisham is a Benedictine monastery.",
+   null
+  ],
+  [
+   6,
+   "IMG_1287_4",
+   6.5,
+   0.5,
+   null,
+   "The monks keep the house and gardens in quiet order.",
+   null
+  ],
+  [
+   7,
+   "IMG_1289_4",
+   0.2,
+   0.6,
+   null,
+   "Visitors can walk the gardens,",
+   null
+  ],
+  [
+   7,
+   "IMG_1288_4",
+   0.3,
+   0.4,
+   null,
+   "and step into the old sitting room and library.",
+   null
+  ],
+  [
+   8,
+   "IMG_1288_4",
+   4.3,
+   0.6,
+   null,
+   "Open on weekends and public holidays.",
+   "TIP · CHECK BEFORE YOU GO"
+  ],
+  [
+   8,
+   "IMG_1284_4",
+   8.0,
+   0.4,
+   null,
+   "Open on weekends and public holidays.",
+   "TIP · CHECK BEFORE YOU GO"
+  ],
+  [
+   9,
+   "IMG_1284_4",
+   14.0,
+   1,
+   null,
+   "Come early, walk slowly, and take in the silence.",
+   null
+  ]
+ ]
+}
