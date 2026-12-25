@@ -40,3 +40,7 @@
 | 2026-12-25 | card 13:00 | ISS: first pump-module spacewalk on Dec 24 by Menon and Kutryk, 6 h 20 min; more spacewalks needed | NASA |
 | 2026-12-25 | card 19:30 | LOXSAT cryogenic demo launched Dec 23 on Rocket Lab Electron (Rocket Lab photo of Aug 12, published by NASA) | NASA |
 | 2026-12-25 | reel 20:30 | ISS: first pump-module spacewalk on Dec 24 | NASA |
+| 2026-12-26 | card 07:30 | Hubble: star's magnetic field siphoning atmosphere of exoplanet DS Tuc A b (Nature Astronomy, Dec 24; photo of Hubble from May 19, 2009) | NASA |
+| 2026-12-26 | card 13:00 | Webb: NGC 602 in the Small Magellanic Cloud, last Picture of the Month of 2026 (released Dec 18) | ESA/Webb, NASA |
+| 2026-12-26 | card 19:30 | Voyager 1 returns science data again (first data Dec 19; NASA blog Dec 22; artist's concept image) | NASA/JPL |
+| 2026-12-26 | reel 20:30 | Voyager 1 returns science data again | NASA/JPL |
