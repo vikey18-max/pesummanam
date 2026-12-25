@@ -1,0 +1,44 @@
+{
+  "date_ta": "26 டிசம்பர் 2026",
+  "cards": [
+    {
+      "id": "1-hubble-dstuc",
+      "style": "poster",
+      "headline": "கோளின் வளிமண்டலம் பறிபோவதைக் கண்ட ஹப்பிள் தொலைநோக்கி",
+      "highlight": "ஹப்பிள்",
+      "photo": "photos/hubble-sq.jpg",
+      "credit": "படம்: NASA (2009 மே 19)"
+    },
+    {
+      "id": "2-webb-ngc602",
+      "style": "poster",
+      "headline": "தூசுக்குள் மறைந்த நட்சத்திரங்களைக் காட்டும் ஜேம்ஸ் வெப்",
+      "highlight": "ஜேம்ஸ் வெப்",
+      "photo": "photos/webb-sq.jpg",
+      "credit": "படம்: ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota",
+      "headline_size": 80
+    },
+    {
+      "id": "3-voyager1",
+      "style": "poster",
+      "headline": "மீண்டும் அறிவியல் தரவுகளை அனுப்பத் தொடங்கிய வாயேஜர் 1",
+      "highlight": "வாயேஜர் 1",
+      "photo": "photos/voyager-sq.jpg",
+      "credit": "படம்: NASA/JPL-Caltech (கலைஞரின் சித்திரிப்பு)"
+    }
+  ],
+  "reel": {
+    "art": "stars",
+    "seconds_per_scene": 5,
+    "scenes": [
+      "வாயேஜர் 1 மீண்டும் பேசுகிறது!",
+      "நவம்பர் 14 முதல் அதன் அறிவியல் தரவுகள் நின்றிருந்தன",
+      "டிசம்பர் 19 அன்று அறிவியல் தரவுகள் மீண்டும் பூமியை வந்தடைந்தன",
+      "பூமியிலிருந்து சுமார் 2,590 கோடி கி.மீ. தொலைவில் உள்ளது",
+      "ஒரு கட்டளை சென்றடையவே ஒரு முழு நாள் ஆகும்!",
+      "தினமும் விண்வெளி செய்திகள் தமிழில் — பின்தொடருங்கள்"
+    ],
+    "photo": "photos/voyager-sq.jpg",
+    "credit": "படம்: NASA/JPL-Caltech (கலைஞரின் சித்திரிப்பு)"
+  }
+}
