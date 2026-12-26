@@ -44,3 +44,7 @@
 | 2026-12-26 | card 13:00 | Webb: NGC 602 in the Small Magellanic Cloud, last Picture of the Month of 2026 (released Dec 18) | ESA/Webb, NASA |
 | 2026-12-26 | card 19:30 | Voyager 1 returns science data again (first data Dec 19; NASA blog Dec 22; artist's concept image) | NASA/JPL |
 | 2026-12-26 | reel 20:30 | Voyager 1 returns science data again | NASA/JPL |
+| 2026-12-27 | card 07:30 | ISS: second pump-module spacewalk (US EVA 103) set for Dec 27, 7:30 a.m. EST, Menon and Kutryk (NASA photo of Kutryk on the Dec 24 spacewalk) | NASA |
+| 2026-12-27 | card 13:00 | Hera mission extended: flyby of 12-km asteroid Benguella on May 8, 2028 (ESA, Dec 22; photo is NASA DART's 2022 image of Didymos and Dimorphos) | ESA |
+| 2026-12-27 | card 19:30 | BepiColombo: MPO and Mio separated Dec 9, first two-spacecraft mission at Mercury (ESA, Dec 10; photo is NASA MESSENGER colour view of Mercury) | ESA |
+| 2026-12-27 | reel 20:30 | Hera mission extended to asteroid Benguella | ESA |
