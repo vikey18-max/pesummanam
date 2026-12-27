@@ -48,3 +48,7 @@
 | 2026-12-27 | card 13:00 | Hera mission extended: flyby of 12-km asteroid Benguella on May 8, 2028 (ESA, Dec 22; photo is NASA DART's 2022 image of Didymos and Dimorphos) | ESA |
 | 2026-12-27 | card 19:30 | BepiColombo: MPO and Mio separated Dec 9, first two-spacecraft mission at Mercury (ESA, Dec 10; photo is NASA MESSENGER colour view of Mercury) | ESA |
 | 2026-12-27 | reel 20:30 | Hera mission extended to asteroid Benguella | ESA |
+| 2026-12-28 | card 07:30 | ISS: second pump-module spacewalk done Dec 27 (6 h 9 min), spare pump installed; third spacewalk no earlier than Dec 29 (NASA photo of Menon on Canadarm2, Dec 27) | NASA |
+| 2026-12-28 | card 13:00 | Twin cyclones Kaani and Bertrand spinning in opposite directions over the Indian Ocean (NOAA-20 VIIRS image of Dec 10; NASA Earth Observatory, Dec 11) | NASA Earth Observatory |
+| 2026-12-28 | card 19:30 | Roman Coronagraph blocks starlight by a factor of more than 10 million (NASA blog Dec 22; photo of the assembled observatory, Nov 2025) | NASA |
+| 2026-12-28 | reel 20:30 | ISS: second pump-module spacewalk done, spare pump installed | NASA |
