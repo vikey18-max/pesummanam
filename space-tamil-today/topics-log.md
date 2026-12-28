@@ -52,3 +52,7 @@
 | 2026-12-28 | card 13:00 | Twin cyclones Kaani and Bertrand spinning in opposite directions over the Indian Ocean (NOAA-20 VIIRS image of Dec 10; NASA Earth Observatory, Dec 11) | NASA Earth Observatory |
 | 2026-12-28 | card 19:30 | Roman Coronagraph blocks starlight by a factor of more than 10 million (NASA blog Dec 22; photo of the assembled observatory, Nov 2025) | NASA |
 | 2026-12-28 | reel 20:30 | ISS: second pump-module spacewalk done, spare pump installed | NASA |
+| 2026-12-29 | card 07:30 | Artemis III SLS short stack began rolling to Pad 39B on Dec 28 (shortly after 6 a.m. EST) for a tanking test (NASA photo of Dec 28) | NASA |
+| 2026-12-29 | card 13:00 | ISS long-exposure photo of fishing-boat and city lights across Southeast Asia (taken Nov 28; NASA image article Dec 9) | NASA |
+| 2026-12-29 | card 19:30 | Solar Orbiter's fifth Venus flyby on Dec 24, about 950 km above the surface; orbit tilt 17° to 24° (ESA, Dec 28; ESA/ATG medialab artist's impression published by NASA) | ESA |
+| 2026-12-29 | reel 20:30 | Artemis III SLS short stack began rolling to Pad 39B | NASA |
