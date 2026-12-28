@@ -1,0 +1,45 @@
+{
+  "date_ta": "29 டிசம்பர் 2026",
+  "cards": [
+    {
+      "id": "1-artemis3-rollout",
+      "style": "poster",
+      "headline": "ஏவுதளத்தை நோக்கி நகரத் தொடங்கிய ஆர்ட்டெமிஸ் III ராக்கெட்",
+      "highlight": "ஆர்ட்டெமிஸ் III",
+      "photo": "photos/artemis-sq.jpg",
+      "credit": "படம்: NASA/Clayton Rougelot (2026 டிசம்பர் 28)"
+    },
+    {
+      "id": "2-iss-night-lights",
+      "style": "poster",
+      "headline": "விண்ணிலிருந்து தெரியும் தென்கிழக்கு ஆசியாவின் வண்ண விளக்குகள்",
+      "highlight": "தென்கிழக்கு ஆசியாவின்",
+      "photo": "photos/iss-sq.jpg",
+      "credit": "படம்: NASA/Luke Delaney (2026 நவம்பர் 28)",
+      "headline_size": 78
+    },
+    {
+      "id": "3-solar-orbiter-venus",
+      "style": "poster",
+      "headline": "வெள்ளியை அருகில் கடந்து சென்ற சோலார் ஆர்பிட்டர் விண்கலம்",
+      "highlight": "சோலார் ஆர்பிட்டர்",
+      "photo": "photos/solo-sq.jpg",
+      "credit": "சித்திரம்: ESA/ATG medialab",
+      "headline_size": 78
+    }
+  ],
+  "reel": {
+    "art": "rocket",
+    "seconds_per_scene": 5,
+    "scenes": [
+      "நிலவுத் திட்ட ராக்கெட் ஏவுதளம் நோக்கிப் புறப்பட்டது!",
+      "நாசாவின் ஆர்ட்டெமிஸ் III எஸ்.எல்.எஸ். ராக்கெட்",
+      "டிசம்பர் 28 அன்று ஏவுதளம் 39B நோக்கி நகரத் தொடங்கியது",
+      "சுமார் 6.4 கி.மீ. பயணம்; 12 மணி நேரம் வரை ஆகலாம்",
+      "அடுத்து: எரிபொருள் நிரப்பும் ஒத்திகைச் சோதனை",
+      "தினமும் விண்வெளி செய்திகள் தமிழில் — பின்தொடருங்கள்"
+    ],
+    "photo": "photos/artemis-sq.jpg",
+    "credit": "படம்: NASA/Clayton Rougelot (2026 டிசம்பர் 28)"
+  }
+}
