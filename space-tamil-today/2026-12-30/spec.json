@@ -1,0 +1,43 @@
+{
+  "date_ta": "30 டிசம்பர் 2026",
+  "cards": [
+    {
+      "id": "1-iss-cooling-restored",
+      "style": "poster",
+      "headline": "விண்வெளி நிலையத்தின் குளிரூட்டலை மீட்டெடுத்த விண்வெளி வீரர்கள்",
+      "highlight": "விண்வெளி நிலையத்தின்",
+      "photo": "photos/menon-sq.jpg",
+      "credit": "படம்: NASA (2026 டிசம்பர் 24)"
+    },
+    {
+      "id": "2-orion-a",
+      "style": "poster",
+      "headline": "வண்ணங்களில் ஜொலிக்கும் ஓரியன் A நட்சத்திரப் பிறப்பிடம்",
+      "highlight": "ஓரியன் A",
+      "photo": "photos/oriona-sq.jpg",
+      "credit": "படம்: NASA/CXC/SAO, ESA/XMM-Newton, ESA/Webb/NASA/CSA"
+    },
+    {
+      "id": "3-artemis3-at-pad",
+      "style": "poster",
+      "headline": "10 மணி நேரப் பயணத்தில் ஏவுதளத்தை அடைந்த ஆர்ட்டெமிஸ் III ராக்கெட்",
+      "highlight": "ஆர்ட்டெமிஸ் III",
+      "photo": "photos/artemis-pad-sq.jpg",
+      "credit": "படம்: NASA/Jonathan Shaban (2026 டிசம்பர் 28)"
+    }
+  ],
+  "reel": {
+    "art": "stars",
+    "seconds_per_scene": 5,
+    "scenes": [
+      "விண்வெளி நிலையத்தின் குளிரூட்டல் மீண்டது!",
+      "டிசம்பர் 21 அன்று குளிரூட்டும் சுற்று B திடீரென நின்றது",
+      "பழுதான பம்பை மாற்ற மூன்று விண்வெளி நடைகள்",
+      "டிசம்பர் 29: மேனன், குட்ரிக் 6 மணி 27 நிமிடம் வெளியே பணி",
+      "புதிய பம்ப் இயங்குகிறது; சுற்று B இயல்பு நிலையில்",
+      "தினமும் விண்வெளி செய்திகள் தமிழில் — பின்தொடருங்கள்"
+    ],
+    "photo": "photos/menon-sq.jpg",
+    "credit": "படம்: NASA (2026 டிசம்பர் 24)"
+  }
+}
