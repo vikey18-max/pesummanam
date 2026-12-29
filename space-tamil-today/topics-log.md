@@ -56,3 +56,7 @@
 | 2026-12-29 | card 13:00 | ISS long-exposure photo of fishing-boat and city lights across Southeast Asia (taken Nov 28; NASA image article Dec 9) | NASA |
 | 2026-12-29 | card 19:30 | Solar Orbiter's fifth Venus flyby on Dec 24, about 950 km above the surface; orbit tilt 17° to 24° (ESA, Dec 28; ESA/ATG medialab artist's impression published by NASA) | ESA |
 | 2026-12-29 | reel 20:30 | Artemis III SLS short stack began rolling to Pad 39B | NASA |
+| 2026-12-30 | card 07:30 | ISS: third pump-module spacewalk done Dec 29 (6 h 27 min); spare pump started, cooling Loop B operating normally (NASA photo of Menon on the Dec 24 spacewalk) | NASA |
+| 2026-12-30 | card 13:00 | Orion A star-forming cloud: Chandra + XMM-Newton + Webb composite (released Dec 16; NASA image article Dec 29) | NASA |
+| 2026-12-30 | card 19:30 | Artemis III SLS short stack arrived at Pad 39B about 4 p.m. EST Dec 28 after a 10-hour roll; tanking test next (NASA photo of Dec 28) | NASA |
+| 2026-12-30 | reel 20:30 | ISS: third pump-module spacewalk done, cooling Loop B restored | NASA |
