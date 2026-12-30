@@ -1,0 +1,43 @@
+{
+  "date_ta": "31 டிசம்பர் 2026",
+  "cards": [
+    {
+      "id": "1-starliner-fueling",
+      "style": "poster",
+      "headline": "ஜனவரி ஏவுதலுக்காக எரிபொருள் நிரப்பப்படும் ஸ்டார்லைனர் விண்கலம்",
+      "highlight": "ஸ்டார்லைனர்",
+      "photo": "photos/starliner-pad-sq.jpg",
+      "credit": "படம்: NASA/Isaac Watson (2024 மே 30)"
+    },
+    {
+      "id": "2-hubble-sea-of-stars",
+      "style": "poster",
+      "headline": "நட்சத்திரக் கடலைப் படம் பிடித்த ஹப்பிள் தொலைநோக்கி",
+      "highlight": "ஹப்பிள்",
+      "photo": "photos/hubble-bulge-sq.jpg",
+      "credit": "படம்: NASA, ESA, S. Terry; G. Kober (2026 நவம்பர் 25)"
+    },
+    {
+      "id": "3-adapt-balloon",
+      "style": "poster",
+      "headline": "அண்டார்டிகா வானில் பறக்கத் தயாரான நாசாவின் பலூன்",
+      "highlight": "அண்டார்டிகா",
+      "photo": "photos/adapt-sq.jpg",
+      "credit": "படம்: NASA/Bernard Lee (2026 டிசம்பர் 1)"
+    }
+  ],
+  "reel": {
+    "art": "rocket",
+    "seconds_per_scene": 5,
+    "scenes": [
+      "ஸ்டார்லைனர் ஏவுதலுக்கான ஆயத்தம் தொடங்கியது!",
+      "ஸ்டார்லைனர் விண்கலத்தில் எரிபொருள் நிரப்பும் பணி ஆரம்பம்",
+      "விண்வெளி வீரர்கள் இல்லாத சோதனைப் பயணம் இது",
+      "ஏவுதல் இலக்கு: ஜனவரி 19-க்கு முன்னதாக அல்ல",
+      "அட்லஸ் V ராக்கெட்டில் விண்வெளி நிலையத்தை நோக்கிப் பயணம்",
+      "தினமும் விண்வெளி செய்திகள் தமிழில் — பின்தொடருங்கள்"
+    ],
+    "photo": "photos/starliner-pad-sq.jpg",
+    "credit": "படம்: NASA/Isaac Watson (2024 மே 30)"
+  }
+}
