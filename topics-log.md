@@ -26,6 +26,9 @@
 | 2026-12-26 07:00 | self-development (split-screen) | உதவி தேவைப்படும்போது | heavy crate with weight badge, goal flag, sweat drops, strain marks, tired swirl, help bubble with raised hand, friend, glide lines, green tick |
 | 2026-12-26 13:00 | thinking pattern (split-screen) | பதில் வரத் தாமதமாகும்போது | chat window with waiting clock, phone, angry-face thought cloud, worry waves, reason bubbles (briefcase, cooking pot, bus), book, reply bubble with heart |
 | 2026-12-26 20:00 | emotional (split-screen) | மன்னிப்புக் கேட்க வேண்டியபோது | fraying thread between two people, thorny-twig speech bubble, snapped thread ends, red gap arrow, leafy twig, flower, green bow, hearts |
+| 2026-12-31 07:00 | self-development (split-screen) | புத்தாண்டு இலக்கு வைக்கும்போது | easel board headed 2027, pencil, endless to-do list, floating list sheets, green circle round one goal, star, green footprints, first-step badge |
+| 2026-12-31 13:00 | thinking pattern (split-screen) | கூட்டத்தின் முன் பேசும்போது | microphone, note card, row of listeners, spotlight, staring eyes with red crosses, shiver marks, green sound waves, hearts, clap marks |
+| 2026-12-31 20:00 | emotional (split-screen) | ஆண்டின் கடைசி நாளில் | bench, diary, calendar on a post (31 December), red minus tokens, arch of stars, hearts and smiles, flying calendar leaf, new 1 January leaf |
 | reserved for voice-over (script 01) | self-development | தள்ளிப்போடுவதை நிறுத்த 4 வழிகள் | not built yet |
 | reserved for voice-over (script 02) | psychology facts | நினைவாற்றல் பற்றிய 4 உண்மைகள் | not built yet |
 | reserved for voice-over (script 03) | emotional | தனிமையாக உணரும்போது 4 வரிகள் | not built yet |
