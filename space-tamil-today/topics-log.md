@@ -60,3 +60,7 @@
 | 2026-12-30 | card 13:00 | Orion A star-forming cloud: Chandra + XMM-Newton + Webb composite (released Dec 16; NASA image article Dec 29) | NASA |
 | 2026-12-30 | card 19:30 | Artemis III SLS short stack arrived at Pad 39B about 4 p.m. EST Dec 28 after a 10-hour roll; tanking test next (NASA photo of Dec 28) | NASA |
 | 2026-12-30 | reel 20:30 | ISS: third pump-module spacewalk done, cooling Loop B restored | NASA |
+| 2026-12-31 | card 07:30 | Starliner-1: spacecraft fueling begins; launch no earlier than Jan 19, 2:35 p.m. EST (NASA blog Dec 29; photo of Starliner on Atlas V at SLC-41, May 30, 2024) | NASA |
+| 2026-12-31 | card 13:00 | Hubble: sea of stars toward the galactic bulge, groundwork for Roman (image released Nov 25; NASA image article Dec 1) | NASA |
+| 2026-12-31 | card 19:30 | ADAPT balloon payload passed readiness review for Antarctica flight, awaiting weather (NASA blog Dec 29; photo of Dec 1) | NASA |
+| 2026-12-31 | reel 20:30 | Starliner-1: spacecraft fueling begins | NASA |
