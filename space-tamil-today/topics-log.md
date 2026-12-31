@@ -64,3 +64,7 @@
 | 2026-12-31 | card 13:00 | Hubble: sea of stars toward the galactic bulge, groundwork for Roman (image released Nov 25; NASA image article Dec 1) | NASA |
 | 2026-12-31 | card 19:30 | ADAPT balloon payload passed readiness review for Antarctica flight, awaiting weather (NASA blog Dec 29; photo of Dec 1) | NASA |
 | 2026-12-31 | reel 20:30 | Starliner-1: spacecraft fueling begins | NASA |
+| 2027-01-01 | card 07:30 | NASA's 2027 sky guide: Quadrantids Jan 3, supermoon Jan 22, total solar eclipse Aug 2 (NASA blog Dec 31; photo of the Aug 12, 2026 partial solar eclipse) | NASA |
+| 2027-01-01 | card 13:00 | Snowy Chicago and Lake Michigan from the ISS (photo of Dec 16; NASA image article Dec 30) | NASA |
+| 2027-01-01 | card 19:30 | SkyFall: NASA Ames building the heat shield for the 2.65-m aeroshell carrying three Mars helicopters, arriving 2030 (NASA blog Dec 29; frame from NASA/JPL-Caltech animation) | NASA |
+| 2027-01-01 | reel 20:30 | SkyFall: NASA building the Mars helicopter capsule's heat shield | NASA |
