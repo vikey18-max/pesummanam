@@ -1,0 +1,43 @@
+{
+  "date_ta": "1 ஜனவரி 2027",
+  "cards": [
+    {
+      "id": "1-sky-2027",
+      "style": "poster",
+      "headline": "2027 வானில் காத்திருக்கும் கிரகணங்களும் விண்கல் மழைகளும்",
+      "highlight": "2027",
+      "photo": "photos/eclipse-2026-sq.jpg",
+      "credit": "படம்: NASA/Joel Kowsky (2026 ஆகஸ்ட் 12)"
+    },
+    {
+      "id": "2-snowy-chicago",
+      "style": "poster",
+      "headline": "விண்வெளியிலிருந்து தெரியும் பனி போர்த்திய சிகாகோ நகரம்",
+      "highlight": "சிகாகோ",
+      "photo": "photos/chicago-iss-sq.jpg",
+      "credit": "படம்: CSA/Joshua Kutryk (2026 டிசம்பர் 16)"
+    },
+    {
+      "id": "3-skyfall-heat-shield",
+      "style": "poster",
+      "headline": "செவ்வாய் ஹெலிகாப்டர்களுக்கு நாசாவின் வெப்பக் கவசம்",
+      "highlight": "வெப்பக் கவசம்",
+      "photo": "photos/skyfall-anim-sq.jpg",
+      "credit": "படம்: NASA/JPL-Caltech (அனிமேஷன் காட்சி)"
+    }
+  ],
+  "reel": {
+    "art": "rocket",
+    "seconds_per_scene": 5,
+    "scenes": [
+      "செவ்வாய்க்குச் செல்லும் மூன்று ஹெலிகாப்டர்கள்!",
+      "நாசாவின் ஸ்கைஃபால் கலம் 2030-இல் செவ்வாயை அடையும்",
+      "அதைக் காக்கும் வெப்பக் கவசத்தை நாசாவே உருவாக்குகிறது",
+      "காப்புக் கூட்டின் விட்டம் 2.65 மீட்டர்",
+      "ஹெலிகாப்டர்கள் நிலத்தடிப் பனியைத் தேடும்",
+      "தினமும் விண்வெளி செய்திகள் தமிழில் — பின்தொடருங்கள்"
+    ],
+    "photo": "photos/skyfall-anim-sq.jpg",
+    "credit": "படம்: NASA/JPL-Caltech (அனிமேஷன் காட்சி)"
+  }
+}
