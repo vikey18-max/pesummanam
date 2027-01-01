@@ -32,6 +32,9 @@
 | 2027-01-01 07:00 | self-development (split-screen) | பழக்கம் ஒரு நாள் தவறும்போது | habit chain of tick tokens on a line between two poles, red dashed ring for the missed day, grey crossed tokens, snapped line, fallen tokens, green hop arc, glowing new token |
 | 2027-01-01 13:00 | thinking pattern (split-screen) | நாளையைப் பற்றி நினைக்கும்போது | telescope, 'tomorrow ?' cloud, fence with 'today' sign, paint bucket, paint brush, lightning bolts, red alerts, tipped sign, idea bulb, green painted planks, ticked sign |
 | 2027-01-01 20:00 | emotional (split-screen) | நண்பர் வெற்றி பெறும்போது | winner's podium, medal, confetti, friend, bouquet, measuring thought bubble with two bars, fallen bouquet, flying hearts, shared star |
+| 2027-01-02 07:00 | self-development (split-screen) | புதிதாக ஒன்றைக் கற்கும்போது | guitar, stool, music stand with sheet, wobbly notes, red broken notes, fallen guitar and sheet, metronome, staircase of green notes, star, green tick on the sheet |
+| 2027-01-02 13:00 | thinking pattern (split-screen) | ஒரே ஒரு குறை தெரியும்போது | shelf with five clay pots (one lopsided and cracked), closing tunnel of darkness, red alarm marks, counting stars, clay crumbs, green tick badge |
+| 2027-01-02 20:00 | emotional (split-screen) | நன்றி சொல்ல நினைக்கும்போது | tiffin carrier, friend, chest heart, padlocked speech bubble, thank-you speech bubble, friend's glow, band of light between two hearts |
 | reserved for voice-over (script 01) | self-development | தள்ளிப்போடுவதை நிறுத்த 4 வழிகள் | not built yet |
 | reserved for voice-over (script 02) | psychology facts | நினைவாற்றல் பற்றிய 4 உண்மைகள் | not built yet |
 | reserved for voice-over (script 03) | emotional | தனிமையாக உணரும்போது 4 வரிகள் | not built yet |
