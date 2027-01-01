@@ -68,3 +68,7 @@
 | 2027-01-01 | card 13:00 | Snowy Chicago and Lake Michigan from the ISS (photo of Dec 16; NASA image article Dec 30) | NASA |
 | 2027-01-01 | card 19:30 | SkyFall: NASA Ames building the heat shield for the 2.65-m aeroshell carrying three Mars helicopters, arriving 2030 (NASA blog Dec 29; frame from NASA/JPL-Caltech animation) | NASA |
 | 2027-01-01 | reel 20:30 | SkyFall: NASA building the Mars helicopter capsule's heat shield | NASA |
+| 2027-01-02 | card 07:30 | Hera: underlit view of Didymos and Dimorphos from 24.9 km (image of Dec 16; ESA, Dec 31) | ESA |
+| 2027-01-02 | card 13:00 | Vega-C VV31 launched six IRIDE Nimbus SAR radar satellites on Dec 28 (ESA, Dec 28; ESA-CNES-AVIO liftoff photo) | ESA |
+| 2027-01-02 | card 19:30 | Artemis III short stack tanking test no earlier than Jan 6: countdown to T-30 s explained (NASA, Dec 30; NASA photo of Dec 28 rollout from the VAB) | NASA |
+| 2027-01-02 | reel 20:30 | Hera: underlit view of Didymos and Dimorphos | ESA |
